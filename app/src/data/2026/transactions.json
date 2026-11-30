@@ -13547,6 +13547,25 @@
     ]
   },
   {
+    "id": "3195a242-1d11-4a81-a273-d87b0fa7de5b",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 12,
+    "date": 1795798808895,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16007,
+        "player_name": "Broncos D/ST",
+        "from_team_id": 0,
+        "to_team_id": 10
+      }
+    ]
+  },
+  {
     "id": "30c72ea4-ff03-4157-a42a-5711a5e4136c",
     "type": "WAIVER",
     "status": "EXECUTED",
@@ -13592,6 +13611,25 @@
     ]
   },
   {
+    "id": "30738ad3-c827-4940-bcc9-6d5c23628cb9",
+    "type": "WAIVER",
+    "status": "CANCELED",
+    "team_id": 12,
+    "team_name": "Certfied Mid",
+    "scoring_period": 12,
+    "date": 1795975072407,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4433970,
+        "player_name": "J.J. McCarthy",
+        "from_team_id": 0,
+        "to_team_id": 12
+      }
+    ]
+  },
+  {
     "id": "6948b26c-ef0f-4d60-872e-ce7fc7845177",
     "type": "WAIVER",
     "status": "EXECUTED",
@@ -13607,6 +13645,32 @@
         "player_name": "Simi Fehoko",
         "from_team_id": 0,
         "to_team_id": 7
+      }
+    ]
+  },
+  {
+    "id": "c5e57df8-3590-4ea5-8ca2-51673e1405d2",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 12,
+    "date": 1795971604019,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4685724,
+        "player_name": "Will Anderson Jr.",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": 4567156,
+        "player_name": "Treylon Burks",
+        "from_team_id": 10,
+        "to_team_id": 0
       }
     ]
   },
@@ -13658,6 +13722,32 @@
         "player_id": 3128429,
         "player_name": "Courtland Sutton",
         "from_team_id": 7,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "3f9770c4-231a-4cdb-8a3e-1678b81f79fd",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Jolo Fan Club Co-President",
+    "scoring_period": 12,
+    "date": 1795885211454,
+    "bid_amount": 1,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4432773,
+        "player_name": "Brian Thomas Jr.",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": 4723820,
+        "player_name": "Omar Cooper Jr.",
+        "from_team_id": 5,
         "to_team_id": 0
       }
     ]
@@ -13897,6 +13987,32 @@
     ]
   },
   {
+    "id": "d9abd834-e27f-470c-87bb-14d79a60800e",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 12,
+    "date": 1795885211454,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 3886598,
+        "player_name": "Jauan Jennings",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": 3915189,
+        "player_name": "Roquan Smith",
+        "from_team_id": 10,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
     "id": "d71b74a4-90cf-4c71-a723-793aaa08ae42",
     "type": "WAIVER",
     "status": "FAILED_ROSTERLIMIT",
@@ -13976,6 +14092,32 @@
         "player_name": "Austin Ekeler",
         "from_team_id": 0,
         "to_team_id": 11
+      }
+    ]
+  },
+  {
+    "id": "9893df9d-b758-4c73-9ae5-77056d272794",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 12,
+    "date": 1795885211455,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4879194,
+        "player_name": "Josh Cameron",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": 3117256,
+        "player_name": "Dalton Schultz",
+        "from_team_id": 10,
+        "to_team_id": 0
       }
     ]
   },

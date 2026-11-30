@@ -19518,7 +19518,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 6,
-    "home_score": 117.95,
+    "home_score": 182.2,
     "home_lineup": [
       {
         "player_id": 4429795,
@@ -19542,7 +19542,7 @@
         "position": "QB",
         "pro_team": "CIN",
         "slot_position": "QB",
-        "points": 0
+        "points": 22.55
       },
       {
         "player_id": 4038815,
@@ -19550,7 +19550,7 @@
         "position": "RB",
         "pro_team": "PIT",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 6.4
       },
       {
         "player_id": 3126486,
@@ -19558,7 +19558,7 @@
         "position": "WR",
         "pro_team": "SF",
         "slot_position": "WR",
-        "points": 0
+        "points": 16.9
       },
       {
         "player_id": -16027,
@@ -19574,7 +19574,7 @@
         "position": "K",
         "pro_team": "IND",
         "slot_position": "K",
-        "points": 0
+        "points": 14.0
       },
       {
         "player_id": 4426388,
@@ -19590,7 +19590,7 @@
         "position": "RB",
         "pro_team": "NYJ",
         "slot_position": "RB",
-        "points": 0
+        "points": 2.3
       },
       {
         "player_id": 4685247,
@@ -19598,7 +19598,7 @@
         "position": "RB",
         "pro_team": "NYJ",
         "slot_position": "BE",
-        "points": 0
+        "points": 8.4
       },
       {
         "player_id": 4430027,
@@ -19638,7 +19638,7 @@
         "position": "TE",
         "pro_team": "CIN",
         "slot_position": "TE",
-        "points": 0
+        "points": 2.1
       },
       {
         "player_id": 4686422,
@@ -19646,7 +19646,7 @@
         "position": "WR",
         "pro_team": "HOU",
         "slot_position": "BE",
-        "points": 0
+        "points": 2.1
       },
       {
         "player_id": 2991662,
@@ -19654,11 +19654,11 @@
         "position": "WR",
         "pro_team": "NE",
         "slot_position": "BE",
-        "points": 0
+        "points": 12.2
       }
     ],
     "away_team_id": 5,
-    "away_score": 34.05,
+    "away_score": 115.15,
     "away_lineup": [
       {
         "player_id": 4241389,
@@ -19674,7 +19674,7 @@
         "position": "RB",
         "pro_team": "LV",
         "slot_position": "RB",
-        "points": 0
+        "points": 13.8
       },
       {
         "player_id": 3916387,
@@ -19682,7 +19682,7 @@
         "position": "QB",
         "pro_team": "BAL",
         "slot_position": "IR",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4431459,
@@ -19690,7 +19690,7 @@
         "position": "TE",
         "pro_team": "IND",
         "slot_position": "TE",
-        "points": 0
+        "points": 13.8
       },
       {
         "player_id": 4047365,
@@ -19730,7 +19730,7 @@
         "position": "RB",
         "pro_team": "SF",
         "slot_position": "BE",
-        "points": 0
+        "points": 2.1
       },
       {
         "player_id": 2612151,
@@ -19738,7 +19738,7 @@
         "position": "LB",
         "pro_team": "DEN",
         "slot_position": "DP",
-        "points": 0
+        "points": 25.0
       },
       {
         "player_id": 4880281,
@@ -19746,7 +19746,7 @@
         "position": "WR",
         "pro_team": "NO",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 6.8
       },
       {
         "player_id": 4685702,
@@ -19754,7 +19754,7 @@
         "position": "RB",
         "pro_team": "CLE",
         "slot_position": "RB",
-        "points": 0
+        "points": 8.6
       },
       {
         "player_id": 4596448,
@@ -19765,20 +19765,12 @@
         "points": 0
       },
       {
-        "player_id": 4723820,
-        "name": "Omar Cooper Jr.",
-        "position": "WR",
-        "pro_team": "NYJ",
-        "slot_position": "BE",
-        "points": 0
-      },
-      {
         "player_id": -16030,
         "name": "Jaguars D/ST",
         "position": "D/ST",
         "pro_team": "JAX",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 2.0
       },
       {
         "player_id": 14880,
@@ -19786,7 +19778,7 @@
         "position": "QB",
         "pro_team": "MIN",
         "slot_position": "QB",
-        "points": 0
+        "points": 11.1
       },
       {
         "player_id": 3116365,
@@ -19794,7 +19786,7 @@
         "position": "TE",
         "pro_team": "BAL",
         "slot_position": "BE",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 4429084,
@@ -19802,7 +19794,15 @@
         "position": "QB",
         "pro_team": "IND",
         "slot_position": "BE",
-        "points": 0
+        "points": 17.4
+      },
+      {
+        "player_id": 4432773,
+        "name": "Brian Thomas Jr.",
+        "position": "WR",
+        "pro_team": "JAX",
+        "slot_position": "BE",
+        "points": 1.7
       }
     ]
   },
@@ -19811,7 +19811,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 4,
-    "home_score": 58.95,
+    "home_score": 193.45,
     "home_lineup": [
       {
         "player_id": 4242335,
@@ -19819,7 +19819,7 @@
         "position": "RB",
         "pro_team": "IND",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 32.9
       },
       {
         "player_id": 4569618,
@@ -19827,14 +19827,14 @@
         "position": "WR",
         "pro_team": "NYJ",
         "slot_position": "WR",
-        "points": 0
+        "points": 11.4
       },
       {
         "player_id": 4685472,
         "name": "Tetairoa McMillan",
         "position": "WR",
         "pro_team": "CAR",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "BE",
         "points": 0
       },
       {
@@ -19842,8 +19842,8 @@
         "name": "Jaxon Smith-Njigba",
         "position": "WR",
         "pro_team": "SEA",
-        "slot_position": "WR",
-        "points": 0
+        "slot_position": "RB/WR/TE",
+        "points": 26.8
       },
       {
         "player_id": 4569173,
@@ -19851,7 +19851,7 @@
         "position": "RB",
         "pro_team": "NE",
         "slot_position": "BE",
-        "points": 0
+        "points": 42.0
       },
       {
         "player_id": 3040151,
@@ -19859,7 +19859,7 @@
         "position": "TE",
         "pro_team": "SF",
         "slot_position": "TE",
-        "points": 0
+        "points": 13.5
       },
       {
         "player_id": 4569987,
@@ -19867,7 +19867,7 @@
         "position": "RB",
         "pro_team": "PIT",
         "slot_position": "RB",
-        "points": 0
+        "points": 5.6
       },
       {
         "player_id": 2577417,
@@ -19890,8 +19890,8 @@
         "name": "Jakobi Meyers",
         "position": "WR",
         "pro_team": "JAX",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "WR",
+        "points": 12.0
       },
       {
         "player_id": 15818,
@@ -19899,7 +19899,7 @@
         "position": "WR",
         "pro_team": "SF",
         "slot_position": "BE",
-        "points": 0
+        "points": 3.3
       },
       {
         "player_id": 4569559,
@@ -19907,7 +19907,7 @@
         "position": "WR",
         "pro_team": "NO",
         "slot_position": "BE",
-        "points": 0
+        "points": 13.2
       },
       {
         "player_id": 4432577,
@@ -19915,15 +19915,15 @@
         "position": "QB",
         "pro_team": "HOU",
         "slot_position": "BE",
-        "points": 0
+        "points": 32.0
       },
       {
         "player_id": 4686468,
         "name": "Seth McGowan",
         "position": "RB",
         "pro_team": "IND",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "IR",
+        "points": 0.0
       },
       {
         "player_id": -16025,
@@ -19931,7 +19931,7 @@
         "position": "D/ST",
         "pro_team": "SF",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 16.0
       },
       {
         "player_id": 3150744,
@@ -19947,11 +19947,11 @@
         "position": "WR",
         "pro_team": "JAX",
         "slot_position": "DP",
-        "points": 0
+        "points": 16.3
       }
     ],
     "away_team_id": 11,
-    "away_score": 49.45,
+    "away_score": 132.5,
     "away_lineup": [
       {
         "player_id": 4379399,
@@ -19967,7 +19967,7 @@
         "position": "TE",
         "pro_team": "ATL",
         "slot_position": "BE",
-        "points": 0
+        "points": 4.9
       },
       {
         "player_id": 3138826,
@@ -19975,7 +19975,7 @@
         "position": "LB",
         "pro_team": "SF",
         "slot_position": "DP",
-        "points": 0
+        "points": 12.75
       },
       {
         "player_id": 3046779,
@@ -19991,7 +19991,7 @@
         "position": "WR",
         "pro_team": "MIA",
         "slot_position": "WR",
-        "points": 0
+        "points": 9.4
       },
       {
         "player_id": -16012,
@@ -20007,7 +20007,7 @@
         "position": "RB",
         "pro_team": "WSH",
         "slot_position": "RB",
-        "points": 0
+        "points": 15.7
       },
       {
         "player_id": 4612826,
@@ -20015,7 +20015,7 @@
         "position": "WR",
         "pro_team": "LAC",
         "slot_position": "WR",
-        "points": 0
+        "points": 5.8
       },
       {
         "player_id": 4567048,
@@ -20031,7 +20031,7 @@
         "position": "K",
         "pro_team": "MIN",
         "slot_position": "K",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 4366031,
@@ -20039,7 +20039,7 @@
         "position": "WR",
         "pro_team": "HOU",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 10.4
       },
       {
         "player_id": 5083754,
@@ -20055,7 +20055,7 @@
         "position": "WR",
         "pro_team": "WSH",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 7.2
       },
       {
         "player_id": 4367209,
@@ -20063,7 +20063,7 @@
         "position": "TE",
         "pro_team": "MIA",
         "slot_position": "TE",
-        "points": 0
+        "points": 17.8
       },
       {
         "player_id": 4710855,
@@ -20079,7 +20079,7 @@
         "position": "WR",
         "pro_team": "PIT",
         "slot_position": "BE",
-        "points": 0
+        "points": 4.7
       },
       {
         "player_id": 3068267,
@@ -20087,7 +20087,7 @@
         "position": "RB",
         "pro_team": "WSH",
         "slot_position": "BE",
-        "points": 0
+        "points": 5.9
       }
     ]
   },
@@ -20096,7 +20096,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 12,
-    "home_score": 27.0,
+    "home_score": 107.6,
     "home_lineup": [
       {
         "player_id": 3117251,
@@ -20104,7 +20104,7 @@
         "position": "RB",
         "pro_team": "SF",
         "slot_position": "RB",
-        "points": 0
+        "points": 19.1
       },
       {
         "player_id": 4870808,
@@ -20112,7 +20112,7 @@
         "position": "RB",
         "pro_team": "ARI",
         "slot_position": "BE",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4723086,
@@ -20127,16 +20127,16 @@
         "name": "Tee Higgins",
         "position": "WR",
         "pro_team": "CIN",
-        "slot_position": "WR",
-        "points": 0
+        "slot_position": "IR",
+        "points": 0.0
       },
       {
         "player_id": 4432708,
         "name": "Marvin Harrison Jr.",
         "position": "WR",
         "pro_team": "HOU",
-        "slot_position": "IR",
-        "points": 0
+        "slot_position": "WR",
+        "points": 16.3
       },
       {
         "player_id": 4239996,
@@ -20144,7 +20144,7 @@
         "position": "RB",
         "pro_team": "NO",
         "slot_position": "RB",
-        "points": 0
+        "points": 11.9
       },
       {
         "player_id": 4047650,
@@ -20152,7 +20152,7 @@
         "position": "WR",
         "pro_team": "PIT",
         "slot_position": "BE",
-        "points": 0
+        "points": 12.6
       },
       {
         "player_id": 4431611,
@@ -20168,15 +20168,15 @@
         "position": "TE",
         "pro_team": "NYG",
         "slot_position": "TE",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 4361741,
         "name": "Brock Purdy",
         "position": "QB",
         "pro_team": "SF",
-        "slot_position": "QB",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 3055899,
@@ -20192,7 +20192,7 @@
         "position": "D/ST",
         "pro_team": "BAL",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 7.0
       },
       {
         "player_id": 4036133,
@@ -20200,7 +20200,7 @@
         "position": "TE",
         "pro_team": "MIN",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 18.3
       },
       {
         "player_id": 4427095,
@@ -20208,15 +20208,7 @@
         "position": "WR",
         "pro_team": "NE",
         "slot_position": "WR",
-        "points": 0
-      },
-      {
-        "player_id": 4427728,
-        "name": "Bam Knight",
-        "position": "RB",
-        "pro_team": "ARI",
-        "slot_position": "BE",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 4362759,
@@ -20227,48 +20219,40 @@
         "points": 24.5
       },
       {
-        "player_id": 3116389,
-        "name": "Samaje Perine",
-        "position": "RB",
-        "pro_team": "CIN",
-        "slot_position": "BE",
-        "points": 0
-      },
-      {
         "player_id": 4373626,
         "name": "Tyler Allgeier",
         "position": "RB",
         "pro_team": "ARI",
         "slot_position": "BE",
-        "points": 0
+        "points": 16.6
       }
     ],
     "away_team_id": 7,
-    "away_score": 60.8,
+    "away_score": 185.4,
     "away_lineup": [
       {
         "player_id": 4362628,
         "name": "Ja'Marr Chase",
         "position": "WR",
         "pro_team": "CIN",
-        "slot_position": "RB/WR/TE",
-        "points": 0
+        "slot_position": "WR",
+        "points": 2.5
       },
       {
         "player_id": 4426502,
         "name": "Drake London",
         "position": "WR",
         "pro_team": "ATL",
-        "slot_position": "RB/WR/TE",
-        "points": 0
+        "slot_position": "BE",
+        "points": 18.3
       },
       {
         "player_id": 4429615,
         "name": "Zay Flowers",
         "position": "WR",
         "pro_team": "BAL",
-        "slot_position": "WR",
-        "points": 0
+        "slot_position": "RB/WR/TE",
+        "points": 22.0
       },
       {
         "player_id": 4035538,
@@ -20276,7 +20260,7 @@
         "position": "RB",
         "pro_team": "HOU",
         "slot_position": "BE",
-        "points": 0
+        "points": 6.9
       },
       {
         "player_id": 4685278,
@@ -20307,8 +20291,8 @@
         "name": "Chris Rodriguez Jr.",
         "position": "RB",
         "pro_team": "JAX",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "RB/WR/TE",
+        "points": 21.8
       },
       {
         "player_id": 3139477,
@@ -20324,7 +20308,7 @@
         "position": "WR",
         "pro_team": "CLE",
         "slot_position": "BE",
-        "points": 0
+        "points": 11.3
       },
       {
         "player_id": 4696981,
@@ -20332,7 +20316,7 @@
         "position": "RB",
         "pro_team": "NYG",
         "slot_position": "RB",
-        "points": 0
+        "points": 7.3
       },
       {
         "player_id": 5081397,
@@ -20340,7 +20324,7 @@
         "position": "RB",
         "pro_team": "CLE",
         "slot_position": "BE",
-        "points": 0
+        "points": 6.1
       },
       {
         "player_id": 2971573,
@@ -20348,7 +20332,7 @@
         "position": "K",
         "pro_team": "HOU",
         "slot_position": "K",
-        "points": 0
+        "points": 17.0
       },
       {
         "player_id": 4876017,
@@ -20356,7 +20340,7 @@
         "position": "LB",
         "pro_team": "CLE",
         "slot_position": "DP",
-        "points": 0
+        "points": 28.0
       },
       {
         "player_id": -16023,
@@ -20364,7 +20348,7 @@
         "position": "D/ST",
         "pro_team": "PIT",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 26.0
       },
       {
         "player_id": 5220680,
@@ -20380,7 +20364,7 @@
         "position": "WR",
         "pro_team": "ARI",
         "slot_position": "BE",
-        "points": 0
+        "points": 10.4
       }
     ]
   },
@@ -20389,7 +20373,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 1,
-    "home_score": 16.5,
+    "home_score": 154.5,
     "home_lineup": [
       {
         "player_id": 4685382,
@@ -20397,15 +20381,15 @@
         "position": "RB",
         "pro_team": "LAC",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 19.9
       },
       {
         "player_id": 4432620,
         "name": "Parker Washington",
         "position": "WR",
         "pro_team": "JAX",
-        "slot_position": "WR",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 4360689,
@@ -20413,7 +20397,7 @@
         "position": "QB",
         "pro_team": "NO",
         "slot_position": "QB",
-        "points": 0
+        "points": 15.6
       },
       {
         "player_id": 4569603,
@@ -20421,7 +20405,7 @@
         "position": "WR",
         "pro_team": "MIA",
         "slot_position": "BE",
-        "points": 0
+        "points": 3.3
       },
       {
         "player_id": -16016,
@@ -20429,7 +20413,7 @@
         "position": "D/ST",
         "pro_team": "MIN",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 17.0
       },
       {
         "player_id": 4426340,
@@ -20437,7 +20421,7 @@
         "position": "LB",
         "pro_team": "LV",
         "slot_position": "DP",
-        "points": 0
+        "points": 15.5
       },
       {
         "player_id": 4568490,
@@ -20445,7 +20429,7 @@
         "position": "RB",
         "pro_team": "DEN",
         "slot_position": "IR",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4697815,
@@ -20453,7 +20437,7 @@
         "position": "RB",
         "pro_team": "WSH",
         "slot_position": "BE",
-        "points": 0
+        "points": 2.6
       },
       {
         "player_id": 4372016,
@@ -20461,15 +20445,15 @@
         "position": "WR",
         "pro_team": "DEN",
         "slot_position": "WR",
-        "points": 0
+        "points": 11.8
       },
       {
         "player_id": 4361370,
         "name": "Chris Olave",
         "position": "WR",
         "pro_team": "NO",
-        "slot_position": "RB/WR/TE",
-        "points": 0
+        "slot_position": "WR",
+        "points": 19.9
       },
       {
         "player_id": 4430737,
@@ -20485,7 +20469,7 @@
         "position": "RB",
         "pro_team": "LV",
         "slot_position": "BE",
-        "points": 0
+        "points": 1.9
       },
       {
         "player_id": 4702555,
@@ -20493,7 +20477,7 @@
         "position": "RB",
         "pro_team": "DEN",
         "slot_position": "RB",
-        "points": 0
+        "points": 15.2
       },
       {
         "player_id": 4688380,
@@ -20501,7 +20485,7 @@
         "position": "QB",
         "pro_team": "TEN",
         "slot_position": "BE",
-        "points": 0
+        "points": 28.95
       },
       {
         "player_id": 3124679,
@@ -20509,15 +20493,15 @@
         "position": "K",
         "pro_team": "NYJ",
         "slot_position": "K",
-        "points": 0
+        "points": 11.0
       },
       {
         "player_id": 4603186,
         "name": "Jack Bech",
         "position": "WR",
         "pro_team": "LV",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "RB/WR/TE",
+        "points": 1.3
       },
       {
         "player_id": 4432777,
@@ -20533,11 +20517,11 @@
         "position": "TE",
         "pro_team": "JAX",
         "slot_position": "TE",
-        "points": 0
+        "points": 10.8
       }
     ],
     "away_team_id": 8,
-    "away_score": 27.6,
+    "away_score": 118.4,
     "away_lineup": [
       {
         "player_id": 4362238,
@@ -20545,7 +20529,7 @@
         "position": "RB",
         "pro_team": "CIN",
         "slot_position": "RB",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 3043078,
@@ -20553,7 +20537,7 @@
         "position": "RB",
         "pro_team": "BAL",
         "slot_position": "RB",
-        "points": 0
+        "points": 9.6
       },
       {
         "player_id": 16800,
@@ -20568,8 +20552,8 @@
         "name": "Brock Bowers",
         "position": "TE",
         "pro_team": "LV",
-        "slot_position": "TE",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 4871023,
@@ -20577,15 +20561,15 @@
         "position": "WR",
         "pro_team": "TEN",
         "slot_position": "WR",
-        "points": 0
+        "points": 22.1
       },
       {
         "player_id": 4685512,
         "name": "Jadarian Price",
         "position": "RB",
         "pro_team": "SEA",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "RB/WR/TE",
+        "points": 4.4
       },
       {
         "player_id": 16737,
@@ -20593,7 +20577,7 @@
         "position": "WR",
         "pro_team": "SF",
         "slot_position": "WR",
-        "points": 0
+        "points": 5.9
       },
       {
         "player_id": 4360569,
@@ -20601,7 +20585,7 @@
         "position": "RB",
         "pro_team": "MIN",
         "slot_position": "BE",
-        "points": 0
+        "points": 13.5
       },
       {
         "player_id": 4360310,
@@ -20609,7 +20593,7 @@
         "position": "QB",
         "pro_team": "JAX",
         "slot_position": "QB",
-        "points": 0
+        "points": 19.0
       },
       {
         "player_id": 4832955,
@@ -20625,7 +20609,7 @@
         "position": "D/ST",
         "pro_team": "SEA",
         "slot_position": "BE",
-        "points": 0
+        "points": 3.0
       },
       {
         "player_id": 4685720,
@@ -20641,15 +20625,15 @@
         "position": "WR",
         "pro_team": "PIT",
         "slot_position": "BE",
-        "points": 0
+        "points": 6.8
       },
       {
         "player_id": 4360635,
         "name": "Chig Okonkwo",
         "position": "TE",
         "pro_team": "WSH",
-        "slot_position": "RB/WR/TE",
-        "points": 0
+        "slot_position": "TE",
+        "points": 6.8
       },
       {
         "player_id": 4597500,
@@ -20657,7 +20641,7 @@
         "position": "WR",
         "pro_team": "NYJ",
         "slot_position": "BE",
-        "points": 0
+        "points": 15.5
       },
       {
         "player_id": 17427,
@@ -20673,7 +20657,7 @@
         "position": "LB",
         "pro_team": "SEA",
         "slot_position": "DP",
-        "points": 0
+        "points": 18.0
       },
       {
         "player_id": -16034,
@@ -20681,7 +20665,7 @@
         "position": "D/ST",
         "pro_team": "HOU",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 1.0
       }
     ]
   },
@@ -20690,7 +20674,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 3,
-    "home_score": 83.15,
+    "home_score": 137.1,
     "home_lineup": [
       {
         "player_id": 4374302,
@@ -20705,8 +20689,8 @@
         "name": "A.J. Brown",
         "position": "WR",
         "pro_team": "NE",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "IR",
+        "points": 0.0
       },
       {
         "player_id": 4259545,
@@ -20746,7 +20730,7 @@
         "position": "WR",
         "pro_team": "NYG",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 11.7
       },
       {
         "player_id": 3929630,
@@ -20762,15 +20746,15 @@
         "position": "WR",
         "pro_team": "LV",
         "slot_position": "BE",
-        "points": 0
+        "points": 3.4
       },
       {
         "player_id": 4432710,
         "name": "TreVeyon Henderson",
         "position": "RB",
         "pro_team": "NE",
-        "slot_position": "IR",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 3917232,
@@ -20786,7 +20770,7 @@
         "position": "TE",
         "pro_team": "PIT",
         "slot_position": "BE",
-        "points": 0
+        "points": 1.1
       },
       {
         "player_id": 4950400,
@@ -20794,7 +20778,7 @@
         "position": "LB",
         "pro_team": "NYG",
         "slot_position": "DP",
-        "points": 0
+        "points": 5.25
       },
       {
         "player_id": 4819231,
@@ -20810,7 +20794,7 @@
         "position": "QB",
         "pro_team": "CLE",
         "slot_position": "QB",
-        "points": 0
+        "points": 22.1
       },
       {
         "player_id": 4038441,
@@ -20818,7 +20802,7 @@
         "position": "RB",
         "pro_team": "BAL",
         "slot_position": "BE",
-        "points": 0
+        "points": 14.5
       },
       {
         "player_id": 4431268,
@@ -20826,7 +20810,7 @@
         "position": "WR",
         "pro_team": "TEN",
         "slot_position": "WR",
-        "points": 0
+        "points": 8.9
       },
       {
         "player_id": -16019,
@@ -20834,11 +20818,11 @@
         "position": "D/ST",
         "pro_team": "NYG",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 6.0
       }
     ],
     "away_team_id": 9,
-    "away_score": 13.2,
+    "away_score": 108.9,
     "away_lineup": [
       {
         "player_id": 4262921,
@@ -20846,7 +20830,7 @@
         "position": "WR",
         "pro_team": "MIN",
         "slot_position": "WR",
-        "points": 0
+        "points": 15.4
       },
       {
         "player_id": 4567750,
@@ -20862,7 +20846,7 @@
         "position": "RB",
         "pro_team": "MIN",
         "slot_position": "RB",
-        "points": 0
+        "points": 14.0
       },
       {
         "player_id": 4385690,
@@ -20886,7 +20870,7 @@
         "position": "RB",
         "pro_team": "NO",
         "slot_position": "BE",
-        "points": 0
+        "points": 2.3
       },
       {
         "player_id": 3121023,
@@ -20918,7 +20902,7 @@
         "position": "RB",
         "pro_team": "SEA",
         "slot_position": "RB",
-        "points": 0
+        "points": 10.0
       },
       {
         "player_id": 4575517,
@@ -20926,7 +20910,7 @@
         "position": "S",
         "pro_team": "BAL",
         "slot_position": "BE",
-        "points": 0
+        "points": 9.75
       },
       {
         "player_id": 2976212,
@@ -20934,7 +20918,7 @@
         "position": "WR",
         "pro_team": "WSH",
         "slot_position": "WR",
-        "points": 0
+        "points": 13.6
       },
       {
         "player_id": 4043130,
@@ -20942,7 +20926,7 @@
         "position": "LB",
         "pro_team": "MIA",
         "slot_position": "DP",
-        "points": 0
+        "points": 7.0
       },
       {
         "player_id": 4689936,
@@ -20958,7 +20942,7 @@
         "position": "TE",
         "pro_team": "SEA",
         "slot_position": "BE",
-        "points": 0
+        "points": 5.6
       },
       {
         "player_id": -16028,
@@ -20966,7 +20950,7 @@
         "position": "D/ST",
         "pro_team": "WSH",
         "slot_position": "D/ST",
-        "points": 0
+        "points": 20.0
       },
       {
         "player_id": 4837248,
@@ -20974,7 +20958,7 @@
         "position": "QB",
         "pro_team": "LV",
         "slot_position": "QB",
-        "points": 0
+        "points": 15.7
       }
     ]
   },
@@ -20983,7 +20967,7 @@
     "status": "in_progress",
     "is_playoff": false,
     "home_team_id": 2,
-    "home_score": 55.65,
+    "home_score": 139.35,
     "home_lineup": [
       {
         "player_id": 4430807,
@@ -20991,7 +20975,7 @@
         "position": "RB",
         "pro_team": "ATL",
         "slot_position": "RB",
-        "points": 0
+        "points": 26.3
       },
       {
         "player_id": 3918298,
@@ -21007,7 +20991,7 @@
         "position": "TE",
         "pro_team": "ARI",
         "slot_position": "TE",
-        "points": 0
+        "points": 20.2
       },
       {
         "player_id": 4431299,
@@ -21031,7 +21015,7 @@
         "position": "RB",
         "pro_team": "TEN",
         "slot_position": "RB",
-        "points": 0
+        "points": 14.2
       },
       {
         "player_id": 4678008,
@@ -21063,7 +21047,7 @@
         "position": "WR",
         "pro_team": "MIN",
         "slot_position": "BE",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4429059,
@@ -21071,7 +21055,7 @@
         "position": "RB",
         "pro_team": "HOU",
         "slot_position": "BE",
-        "points": 0
+        "points": 8.8
       },
       {
         "player_id": -16014,
@@ -21087,7 +21071,7 @@
         "position": "WR",
         "pro_team": "BAL",
         "slot_position": "BE",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4832800,
@@ -21095,7 +21079,7 @@
         "position": "WR",
         "pro_team": "CLE",
         "slot_position": "BE",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4869461,
@@ -21111,7 +21095,7 @@
         "position": "LB",
         "pro_team": "MIA",
         "slot_position": "DP",
-        "points": 0
+        "points": 19.0
       },
       {
         "player_id": 4711533,
@@ -21119,7 +21103,7 @@
         "position": "RB",
         "pro_team": "MIA",
         "slot_position": "BE",
-        "points": 0
+        "points": 18.3
       },
       {
         "player_id": 4362081,
@@ -21127,11 +21111,11 @@
         "position": "K",
         "pro_team": "LAC",
         "slot_position": "K",
-        "points": 0
+        "points": 4.0
       }
     ],
     "away_team_id": 10,
-    "away_score": 19.4,
+    "away_score": 89.0,
     "away_lineup": [
       {
         "player_id": 4258173,
@@ -21139,15 +21123,15 @@
         "position": "WR",
         "pro_team": "HOU",
         "slot_position": "WR",
-        "points": 0
+        "points": 16.2
       },
       {
         "player_id": 4882093,
         "name": "Bhayshul Tuten",
         "position": "RB",
         "pro_team": "JAX",
-        "slot_position": "RB",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 3915416,
@@ -21163,7 +21147,7 @@
         "position": "TE",
         "pro_team": "CLE",
         "slot_position": "TE",
-        "points": 0
+        "points": 10.9
       },
       {
         "player_id": 4426348,
@@ -21171,7 +21155,7 @@
         "position": "QB",
         "pro_team": "WSH",
         "slot_position": "QB",
-        "points": 0
+        "points": 6.7
       },
       {
         "player_id": 4360761,
@@ -21179,7 +21163,7 @@
         "position": "WR",
         "pro_team": "ARI",
         "slot_position": "BE",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4608686,
@@ -21203,15 +21187,15 @@
         "position": "WR",
         "pro_team": "NE",
         "slot_position": "IR",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 3728281,
         "name": "Blake Cashman",
         "position": "LB",
         "pro_team": "MIN",
-        "slot_position": "DP",
-        "points": 0
+        "slot_position": "BE",
+        "points": 0.0
       },
       {
         "player_id": 4686361,
@@ -21219,7 +21203,7 @@
         "position": "K",
         "pro_team": "JAX",
         "slot_position": "K",
-        "points": 0
+        "points": 15.0
       },
       {
         "player_id": 4429023,
@@ -21234,7 +21218,7 @@
         "name": "Kenny Gainwell",
         "position": "RB",
         "pro_team": "TB",
-        "slot_position": "RB/WR/TE",
+        "slot_position": "RB",
         "points": 0
       },
       {
@@ -21243,31 +21227,39 @@
         "position": "QB",
         "pro_team": "DEN",
         "slot_position": "BE",
-        "points": 0
+        "points": -0.85
       },
       {
-        "player_id": 4567156,
-        "name": "Treylon Burks",
+        "player_id": -16007,
+        "name": "Broncos D/ST",
+        "position": "D/ST",
+        "pro_team": "DEN",
+        "slot_position": "D/ST",
+        "points": 8.0
+      },
+      {
+        "player_id": 3886598,
+        "name": "Jauan Jennings",
         "position": "WR",
-        "pro_team": "WSH",
+        "pro_team": "MIN",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 2.0
       },
       {
-        "player_id": 3915189,
-        "name": "Roquan Smith",
-        "position": "LB",
-        "pro_team": "BAL",
-        "slot_position": "BE",
-        "points": 0
+        "player_id": 4879194,
+        "name": "Josh Cameron",
+        "position": "WR",
+        "pro_team": "JAX",
+        "slot_position": "RB/WR/TE",
+        "points": 10.8
       },
       {
-        "player_id": 3117256,
-        "name": "Dalton Schultz",
-        "position": "TE",
+        "player_id": 4685724,
+        "name": "Will Anderson Jr.",
+        "position": "DE",
         "pro_team": "HOU",
-        "slot_position": "BE",
-        "points": 0
+        "slot_position": "DP",
+        "points": 0.0
       }
     ]
   }
