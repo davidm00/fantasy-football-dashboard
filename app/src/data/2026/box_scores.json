@@ -15191,7 +15191,7 @@
       },
       {
         "player_id": 4360698,
-        "name": "Joe Milton",
+        "name": "Joe Milton III",
         "position": "QB",
         "pro_team": "PHI",
         "slot_position": "BE",
@@ -17422,7 +17422,7 @@
       },
       {
         "player_id": 4360698,
-        "name": "Joe Milton",
+        "name": "Joe Milton III",
         "position": "QB",
         "pro_team": "PHI",
         "slot_position": "BE",
@@ -19515,10 +19515,10 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 6,
-    "home_score": 182.2,
+    "home_score": 178.2,
     "home_lineup": [
       {
         "player_id": 4429795,
@@ -19566,7 +19566,7 @@
         "position": "D/ST",
         "pro_team": "TB",
         "slot_position": "D/ST",
-        "points": 0
+        "points": -4.0
       },
       {
         "player_id": 4571557,
@@ -19658,7 +19658,7 @@
       }
     ],
     "away_team_id": 5,
-    "away_score": 115.15,
+    "away_score": 144.85,
     "away_lineup": [
       {
         "player_id": 4241389,
@@ -19722,7 +19722,7 @@
         "position": "WR",
         "pro_team": "CAR",
         "slot_position": "BE",
-        "points": 0
+        "points": 28.2
       },
       {
         "player_id": 4696044,
@@ -19762,7 +19762,7 @@
         "position": "RB",
         "pro_team": "TB",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 29.7
       },
       {
         "player_id": -16030,
@@ -19808,7 +19808,7 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 4,
     "home_score": 193.45,
@@ -19835,7 +19835,7 @@
         "position": "WR",
         "pro_team": "CAR",
         "slot_position": "BE",
-        "points": 0
+        "points": 13.7
       },
       {
         "player_id": 4430878,
@@ -19939,7 +19939,7 @@
         "position": "K",
         "pro_team": "TB",
         "slot_position": "K",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4685415,
@@ -20093,7 +20093,7 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 12,
     "home_score": 107.6,
@@ -20356,7 +20356,7 @@
         "position": "WR",
         "pro_team": "TB",
         "slot_position": "BE",
-        "points": 0
+        "points": 9.1
       },
       {
         "player_id": 4360739,
@@ -20370,7 +20370,7 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 1,
     "home_score": 154.5,
@@ -20617,7 +20617,7 @@
         "position": "QB",
         "pro_team": "CAR",
         "slot_position": "BE",
-        "points": 0
+        "points": 27.2
       },
       {
         "player_id": 4685261,
@@ -20671,7 +20671,7 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 3,
     "home_score": 137.1,
@@ -20822,7 +20822,7 @@
       }
     ],
     "away_team_id": 9,
-    "away_score": 108.9,
+    "away_score": 129.3,
     "away_lineup": [
       {
         "player_id": 4262921,
@@ -20838,7 +20838,7 @@
         "position": "WR",
         "pro_team": "TB",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 20.4
       },
       {
         "player_id": 3042519,
@@ -20964,10 +20964,10 @@
   },
   {
     "week": 12,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 2,
-    "home_score": 139.35,
+    "home_score": 183.35,
     "home_lineup": [
       {
         "player_id": 4430807,
@@ -21023,7 +21023,7 @@
         "position": "RB",
         "pro_team": "CAR",
         "slot_position": "IR",
-        "points": 0
+        "points": 0.0
       },
       {
         "player_id": 4241416,
@@ -21031,7 +21031,7 @@
         "position": "RB",
         "pro_team": "CAR",
         "slot_position": "RB/WR/TE",
-        "points": 0
+        "points": 44.0
       },
       {
         "player_id": 4701936,
@@ -21115,7 +21115,7 @@
       }
     ],
     "away_team_id": 10,
-    "away_score": 89.0,
+    "away_score": 95.3,
     "away_lineup": [
       {
         "player_id": 4258173,
@@ -21219,7 +21219,7 @@
         "position": "RB",
         "pro_team": "TB",
         "slot_position": "RB",
-        "points": 0
+        "points": 6.3
       },
       {
         "player_id": 4426338,
