@@ -2,6 +2,7 @@ import type { Settings, Team, WeekStatus } from "../models/models";
 import seasonYears from "../data/seasons.json";
 import type { HomeSeasonData } from "../routes/loader";
 import { getStanding } from "./teamHelper";
+import { formatScoringWeeks } from "./playoffRounds";
 
 export type TeamRecord = {
   wins: number;
@@ -104,6 +105,7 @@ export function getChampionshipDetails(season: HomeSeasonData) {
 
   return {
     week: finalRound?.week,
+    weekLabel: finalRound ? formatScoringWeeks(finalRound.scoring_weeks ?? [finalRound.week]) : "Week —",
     runnerUp:
       runnerUpId === null || runnerUpId === undefined
         ? undefined

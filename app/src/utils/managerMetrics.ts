@@ -88,6 +88,7 @@ export function getManagerGames(season: SeasonLoaderData, teamId: number) {
       if (!home && game.away_team_id !== teamId) return [];
       return [{
         week,
+        scoringWeeks: [week],
         opponentId: home ? game.away_team_id : game.home_team_id,
         score: home ? game.home_score : game.away_score,
         opponentScore: home ? game.away_score : game.home_score,
@@ -98,13 +99,40 @@ export function getManagerGames(season: SeasonLoaderData, teamId: number) {
     }));
 }
 
+export function getManagerMeetings(season: SeasonLoaderData, teamId: number) {
+  const multiweekRounds = season.bracket.rounds.filter((round) => (round.scoring_weeks?.length ?? 0) > 1);
+  const weeklyGames = getManagerGames(season, teamId);
+  const meetings = weeklyGames.filter((game) =>
+    !multiweekRounds.some((round) => round.scoring_weeks?.includes(game.week)),
+  );
+  for (const round of multiweekRounds) {
+    const weeks = round.scoring_weeks ?? [round.week];
+    if (!weeks.every((week) => season.settings.week_status[week] === "final")) continue;
+    for (const game of round.games) {
+      if (game.is_bye || !game.winner || game.home_score === null || game.away_score === null) continue;
+      const home = game.home_team_id === teamId;
+      if (!home && game.away_team_id !== teamId) continue;
+      const weekly = weeklyGames.find((item) => item.week === round.week &&
+        item.opponentId === (home ? game.away_team_id : game.home_team_id));
+      if (!weekly) continue;
+      meetings.push({
+        ...weekly, scoringWeeks: weeks,
+        score: home ? game.home_score : game.away_score,
+        opponentScore: home ? game.away_score : game.home_score,
+        result: (home ? game.winner === "HOME" : game.winner === "AWAY") ? "W" : "L",
+      });
+    }
+  }
+  return meetings.toSorted((left, right) => left.week - right.week);
+}
+
 export function getManagerRivals(entries: { season: SeasonLoaderData; team: Team }[], includePlayoffs = true) {
   const rivals = new Map<string, {
     id: string; name: string; wins: number; losses: number; ties: number;
     games: number; totalMargin: number; playoffGames: number; trades: number;
   }>();
   for (const { season, team } of entries) {
-    for (const game of getManagerGames(season, team.team_id)) {
+    for (const game of getManagerMeetings(season, team.team_id)) {
       if (!includePlayoffs && game.playoff) continue;
       const opponent = season.teams.find(({ team_id }) => team_id === game.opponentId);
       for (const owner of opponent?.owners ?? []) {
@@ -130,7 +158,7 @@ export function getManagerRivals(entries: { season: SeasonLoaderData; team: Team
 }
 
 export function getRivalryMeetings(entries: { season: SeasonLoaderData; team: Team }[], opponentId: string, includePlayoffs = true) {
-  return entries.flatMap(({ season, team }) => getManagerGames(season, team.team_id)
+  return entries.flatMap(({ season, team }) => getManagerMeetings(season, team.team_id)
     .filter((game) => (includePlayoffs || !game.playoff) &&
       season.teams.find(({ team_id }) => team_id === game.opponentId)?.owners.some(({ id }) => id === opponentId))
     .map((game) => ({ ...game, year: season.year })))

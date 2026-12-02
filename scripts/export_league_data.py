@@ -21,6 +21,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import time
 from dataclasses import dataclass
 from datetime import datetime, timezone
@@ -338,34 +339,45 @@ def espn_id_to_public(owner_map: dict[str, Any]) -> dict[str, dict[str, str]]:
 # --------------------------------------------------------------------------
 
 
+def matchup_period_for_week(league: League, week: int) -> tuple[int, list[int]]:
+    for period, scoring_weeks in league.settings.matchup_periods.items():
+        if week in scoring_weeks:
+            return int(period), sorted(scoring_weeks)
+    raise ValueError(f"season {league.year}: no matchup period contains scoring week {week}")
+
+
 def fetch_week_schedule_raw(league: League, week: int) -> list[dict[str, Any]]:
+    period, _ = matchup_period_for_week(league, week)
     params = {"view": ["mMatchupScore"], "scoringPeriodId": week}
-    filters = {"schedule": {"filterMatchupPeriodIds": {"value": [week]}}}
+    filters = {"schedule": {"filterMatchupPeriodIds": {"value": [period]}}}
     headers = {"x-fantasy-filter": json.dumps(filters)}
     data = league.espn_request.league_get(params=params, headers=headers)
-    return data.get("schedule", [])
+    entries = data.get("schedule", [])
+    if any(entry.get("matchupPeriodId") != period for entry in entries):
+        raise RuntimeError(f"season {league.year} week {week}: unexpected matchup period in schedule")
+    return entries
 
 
-def compute_week_status(league: League, week: int, current_matchup_period: int, schedule_entries: list[dict[str, Any]]) -> str:
-    if week > current_matchup_period:
+def compute_week_status(league: League, week: int, current_scoring_week: int, schedule_entries: list[dict[str, Any]]) -> str:
+    if week > current_scoring_week:
         return "not_started"
-    if week < current_matchup_period:
+    if week < current_scoring_week:
         return "final"
 
-    # week == current_matchup_period: ESPN's own pointer is ambiguous here
+    # week == current_scoring_week: ESPN's own pointer is ambiguous here
     # (it can mark a week "current" before any games kick off, or while
     # games are still being played). Cross-check with the per-matchup
     # "winner" field (ignoring playoff byes, which never resolve a winner)
     # and, if still undecided, the actual NFL kickoff times for that week.
     decided_entries = [e for e in schedule_entries if e.get("away")]
-    if decided_entries and all(e.get("winner") != "UNDECIDED" for e in decided_entries):
+    _, scoring_weeks = matchup_period_for_week(league, week)
+    if week == max(scoring_weeks) and decided_entries and all(
+        e.get("winner") in {"HOME", "AWAY", "TIE"} for e in decided_entries
+    ):
         return "final"
 
-    try:
-        pro_schedule = league._get_pro_schedule(week)  # noqa: SLF001
-        kickoffs = [v[1] for v in pro_schedule.values() if v and v[1]]
-    except Exception:  # noqa: BLE001
-        kickoffs = []
+    pro_schedule = league._get_pro_schedule(week)  # noqa: SLF001
+    kickoffs = [v[1] for v in pro_schedule.values() if v and v[1]]
 
     if kickoffs and datetime.now().timestamp() * 1000 < min(kickoffs):
         return "not_started"
@@ -373,16 +385,12 @@ def compute_week_status(league: League, week: int, current_matchup_period: int, 
 
 
 def compute_all_week_statuses(league: League, weeks: int) -> tuple[dict[int, str], dict[int, list[dict[str, Any]]]]:
-    current_matchup_period = league.currentMatchupPeriod
     statuses: dict[int, str] = {}
     schedule_by_week: dict[int, list[dict[str, Any]]] = {}
     for week in range(1, weeks + 1):
-        try:
-            entries = fetch_week_schedule_raw(league, week)
-        except Exception:  # noqa: BLE001
-            entries = []
+        entries = fetch_week_schedule_raw(league, week)
         schedule_by_week[week] = entries
-        statuses[week] = compute_week_status(league, week, current_matchup_period, entries)
+        statuses[week] = compute_week_status(league, week, league.current_week, entries)
         time.sleep(REQUEST_DELAY_SECONDS)
     return statuses, schedule_by_week
 
@@ -408,7 +416,7 @@ def serialize_settings_raw(league: League, week_statuses: dict[int, str]) -> dic
         "acquisition_budget": settings.acquisition_budget,
         "waiver_type": "faab" if settings.faab else "waivers",
         "faab_budget": settings.acquisition_budget if settings.faab else None,
-        "current_week": league.currentMatchupPeriod,
+        "current_week": league.current_week,
         "week_status": {str(wk): status for wk, status in sorted(week_statuses.items())},
     }
 
@@ -437,8 +445,51 @@ def serialize_team_raw(team: Any) -> dict[str, Any]:
 def total_weeks(league: League) -> int:
     """Total scoring weeks (regular season + playoffs) for this season."""
     if league.settings.matchup_periods:
-        return max(int(period) for period in league.settings.matchup_periods)
+        return max(week for weeks in league.settings.matchup_periods.values() for week in weeks)
     return league.current_week
+
+
+def normalize_week_scores(
+    league: League, week: int, box_scores: list[dict[str, Any]], schedule: list[dict[str, Any]]
+) -> list[dict[str, Any]]:
+    _, scoring_weeks = matchup_period_for_week(league, week)
+    entries = {(entry.get("home", {}).get("teamId"), (entry.get("away") or {}).get("teamId")): entry for entry in schedule}
+    actual_pairs = {(box["home_team_id"], box["away_team_id"]) for box in box_scores}
+    if actual_pairs != set(entries):
+        raise RuntimeError(f"season {league.year} week {week}: box-score pairing differs from schedule")
+    normalized = []
+    for box in box_scores:
+        entry = entries[(box["home_team_id"], box["away_team_id"])]
+        result = dict(box)
+        for side in ("home", "away"):
+            team = entry.get(side) or {}
+            points = team.get("pointsByScoringPeriod", {}).get(str(week))
+            if points is None and len(scoring_weeks) == 1:
+                points = team.get("totalPointsLive", team.get("totalPoints"))
+            if points is not None and (not isinstance(points, (int, float)) or not math.isfinite(points)):
+                raise RuntimeError(f"season {league.year} week {week}: invalid {side} score")
+            result[f"{side}_score"] = round(points, 2) if points is not None else None
+        normalized.append(result)
+    return normalized
+
+
+def fetch_box_score_week(
+    league: League, week: int, status: str, schedule: list[dict[str, Any]], player_team_cache: dict[int, int]
+) -> tuple[list[dict[str, Any]], bool]:
+    try:
+        boxes = [serialize_box_score_raw(box, week, status)
+                 for box in league.box_scores(week=week, player_team_cache=player_team_cache)]
+        detailed = True
+    except Exception as exc:  # noqa: BLE001 - preserve score-only coverage, explicitly reported by callers
+        print(f"[export] season {league.year} week {week}: lineups unavailable ({type(exc).__name__}); using score-only schedule")
+        boxes = [{
+            "week": week, "status": status, "is_playoff": week > league.settings.reg_season_count,
+            "home_team_id": (entry.get("home") or {}).get("teamId"),
+            "away_team_id": (entry.get("away") or {}).get("teamId"),
+            "home_lineup": [], "away_lineup": [],
+        } for entry in schedule]
+        detailed = False
+    return normalize_week_scores(league, week, boxes, schedule), detailed
 
 
 def serialize_box_player(player: Any) -> dict[str, Any]:
@@ -937,6 +988,7 @@ def build_bracket_public(
     schedule_by_week: dict[int, list[dict[str, Any]]],
     regular_season_length: int,
     weeks: int,
+    matchup_periods: dict[str, list[int]] | None = None,
 ) -> dict[str, Any]:
     """Reconstructed from playoff-week schedule entries (playoffTierType,
     winner, teamId, totalPoints).
@@ -948,19 +1000,27 @@ def build_bracket_public(
 
     A bye (one team, no opponent) is marked with "is_bye": true and its
     "winner" is set to "HOME" (the only team in the game), since the team
-    advances automatically. After this, "winner": "UNDECIDED" means "not
-    played yet" and nothing else.
+    advances automatically. Undecided winners are null.
     """
-    playoff_weeks = [w for w in range(regular_season_length + 1, weeks + 1) if schedule_by_week.get(w)]
+    periods = matchup_periods or {str(w): [w] for w in range(1, weeks + 1)}
+    playoff_periods = sorted(
+        (sorted(values) for values in periods.values() if values and min(values) > regular_season_length),
+        key=lambda values: values[0],
+    )
 
     rounds = []
-    for week in playoff_weeks:
+    for scoring_weeks in playoff_periods:
+        week = scoring_weeks[0]
+        if not schedule_by_week.get(week):
+            continue
         games = []
         for entry in schedule_by_week[week]:
             home = entry.get("home") or {}
             away = entry.get("away") or {}
             is_bye = away.get("teamId") is None
-            winner = "HOME" if is_bye else entry.get("winner", "UNDECIDED")
+            winner = "HOME" if is_bye else entry.get("winner")
+            if winner not in {"HOME", "AWAY"}:
+                winner = None
             games.append(
                 {
                     "tier": entry.get("playoffTierType"),
@@ -972,7 +1032,7 @@ def build_bracket_public(
                     "is_bye": is_bye,
                 }
             )
-        rounds.append({"week": week, "games": games})
+        rounds.append({"week": week, "scoring_weeks": scoring_weeks, "games": games})
 
     champion = None
     if rounds:
@@ -984,7 +1044,7 @@ def build_bracket_public(
                 f"playoff round (week {final_round['week']}), found {len(title_games)}"
             )
         title_game = title_games[0]
-        if title_game["winner"] != "UNDECIDED":
+        if not title_game["is_bye"] and title_game["winner"] in {"HOME", "AWAY"}:
             champion_team_id = (
                 title_game["home_team_id"] if title_game["winner"] == "HOME" else title_game["away_team_id"]
             )
@@ -1097,6 +1157,7 @@ def clean_settings_public(raw_settings: dict[str, Any]) -> dict[str, Any]:
         "team_count": raw_settings["team_count"],
         "regular_season_length": regular_season_length,
         "playoff_weeks": playoff_weeks,
+        "matchup_periods": raw_settings["matchup_periods"],
         "current_week": raw_settings["current_week"],
         "roster_slots": raw_settings["roster_slots"],
         "week_status": raw_settings["week_status"],
@@ -1328,18 +1389,10 @@ def export_season(league: League, espn_to_public: dict[str, dict[str, str]], is_
     box_score_failed_weeks: list[int] = []
     for week in range(1, last_relevant_week + 1):
         status = week_statuses[week]
-        try:
-            week_box_scores = league.box_scores(week=week, player_team_cache=player_team_cache)
-            for bs in week_box_scores:
-                box_scores.append(serialize_box_score_raw(bs, week, status))
-        except Exception:  # noqa: BLE001
+        week_boxes, detailed = fetch_box_score_week(league, week, status, schedule_by_week[week], player_team_cache)
+        box_scores.extend(week_boxes)
+        if not detailed:
             box_score_failed_weeks.append(week)
-            try:
-                week_matchups = league.scoreboard(week=week)
-                for m in week_matchups:
-                    box_scores.append(serialize_matchup_only_raw(m, week, status))
-            except Exception as exc2:  # noqa: BLE001
-                notes.append(f"week {week}: scoreboard also failed ({type(exc2).__name__})")
         time.sleep(REQUEST_DELAY_SECONDS)
 
     if box_score_failed_weeks:
@@ -1348,6 +1401,8 @@ def export_season(league: League, espn_to_public: dict[str, dict[str, str]], is_
             f"({len(box_score_failed_weeks)} of {last_relevant_week}); "
             "fell back to score-only matchup data for those weeks"
         )
+
+    validate_playoff_scores(league, box_scores, week_statuses, schedule_by_week)
 
     # RAW keeps only box_scores.json (full player detail). The old
     # matchups.json duplicated the same records - removed.
@@ -1398,7 +1453,10 @@ def export_season(league: League, espn_to_public: dict[str, dict[str, str]], is_
     write_json(public_dir / "trade_activity_summary.json", privacy_summary)
 
     # --- Playoff bracket ---
-    bracket = build_bracket_public(season, schedule_by_week, raw_settings["regular_season_length"], weeks)
+    bracket = build_bracket_public(
+        season, schedule_by_week, raw_settings["regular_season_length"], weeks,
+        league.settings.matchup_periods,
+    )
     if bracket["champion"] is not None:
         bracket_status = "decided"
     elif bracket["rounds"]:
@@ -1430,6 +1488,103 @@ def export_season(league: League, espn_to_public: dict[str, dict[str, str]], is_
     )
 
 
+def validate_playoff_scores(
+    league: League, boxes: list[dict[str, Any]], statuses: dict[int, str],
+    schedule_by_week: dict[int, list[dict[str, Any]]],
+) -> dict[str, int]:
+    checked_games = 0
+    checked_lineups = 0
+    for week, status in statuses.items():
+        if week <= league.settings.reg_season_count or status != "final":
+            continue
+        schedule = schedule_by_week.get(week, [])
+        if not schedule:
+            raise RuntimeError(f"season {league.year} week {week}: finalized playoff schedule missing")
+        week_boxes = [box for box in boxes if box["week"] == week]
+        normalized = normalize_week_scores(league, week, week_boxes, schedule)
+        if len(week_boxes) != len(schedule):
+            raise RuntimeError(f"season {league.year} week {week}: duplicate/missing playoff games")
+        for box, expected in zip(week_boxes, normalized):
+            if box["home_team_id"] is not None and box["away_team_id"] is not None:
+                checked_games += 1
+            for side in ("home", "away"):
+                if box[f"{side}_team_id"] is None:
+                    if box[f"{side}_score"] is not None or box[f"{side}_lineup"]:
+                        raise RuntimeError(f"season {league.year} week {week}: bye has an invented opponent score or lineup")
+                    continue
+                points = box[f"{side}_score"]
+                if points is None or points != expected[f"{side}_score"]:
+                    raise RuntimeError(f"season {league.year} week {week}: {side} score differs from ESPN weekly points")
+                lineup = box[f"{side}_lineup"]
+                if not lineup:
+                    raise RuntimeError(f"season {league.year} week {week}: {side} playoff lineup missing")
+                starter_points = sum(player["points"] for player in lineup if player["slot_position"] not in {"BE", "IR", "ER"})
+                if not math.isclose(starter_points, points, abs_tol=0.011):
+                    raise RuntimeError(f"season {league.year} week {week}: {side} starter points do not match weekly score")
+                checked_lineups += 1
+
+    for scoring_weeks in league.settings.matchup_periods.values():
+        if min(scoring_weeks) <= league.settings.reg_season_count:
+            continue
+        if not all(statuses.get(week) == "final" for week in scoring_weeks):
+            continue
+        for entry in schedule_by_week[min(scoring_weeks)]:
+            for side in ("home", "away"):
+                team = entry.get(side) or {}
+                if team.get("teamId") is None:
+                    continue
+                weekly = team.get("pointsByScoringPeriod", {})
+                if len(scoring_weeks) > 1:
+                    values = [weekly.get(str(week)) for week in scoring_weeks]
+                    if any(value is None for value in values) or not math.isclose(
+                        sum(value for value in values if value is not None), team["totalPoints"], abs_tol=0.011,
+                    ):
+                        raise RuntimeError(f"season {league.year}: weekly playoff points do not reconcile to round total")
+    return {"weekly_games": checked_games, "lineups": checked_lineups}
+
+
+def refresh_playoffs(league: League) -> dict[str, int]:
+    """Refresh only playoff/settings data; preserve regular-season and owner/transaction exports."""
+    public_dir = PUBLIC_DATA_DIR / str(league.year)
+    existing_boxes = load_json_if_exists(public_dir / "box_scores.json")
+    existing_settings = load_json_if_exists(public_dir / "settings.json")
+    if existing_boxes is None or existing_settings is None:
+        raise RuntimeError(f"season {league.year}: --playoffs-only requires an existing full export")
+    weeks = total_weeks(league)
+    regular_length = league.settings.reg_season_count
+    statuses = {int(week): status for week, status in existing_settings["week_status"].items()
+                if int(week) <= regular_length}
+    schedule_by_week = {}
+    boxes = [box for box in existing_boxes if box["week"] <= regular_length]
+    cache: dict[int, int] = {}
+    for week in range(regular_length + 1, weeks + 1):
+        schedule = fetch_week_schedule_raw(league, week)
+        schedule_by_week[week] = schedule
+        status = compute_week_status(league, week, league.current_week, schedule)
+        statuses[week] = status
+        if status != "not_started":
+            week_boxes, detailed = fetch_box_score_week(league, week, status, schedule, cache)
+            if not detailed:
+                raise RuntimeError(f"season {league.year} week {week}: playoff refresh requires detailed lineups")
+            boxes.extend(clean_box_score_public(box) for box in week_boxes)
+        time.sleep(REQUEST_DELAY_SECONDS)
+    audit = validate_playoff_scores(league, boxes, statuses, schedule_by_week)
+    raw_settings = serialize_settings_raw(league, statuses)
+    if league.current_week <= regular_length:
+        raw_settings["current_week"] = existing_settings["current_week"]
+    settings = clean_settings_public(raw_settings)
+    bracket = build_bracket_public(league.year, schedule_by_week, regular_length, weeks, league.settings.matchup_periods)
+    for week, status in statuses.items():
+        if week <= regular_length and status == "not_started":
+            schedule_by_week[week] = fetch_week_schedule_raw(league, week)
+            time.sleep(REQUEST_DELAY_SECONDS)
+    matchups = clean_matchups_public(boxes, weeks, statuses, schedule_by_week)
+    for filename, data in [("settings.json", settings), ("box_scores.json", boxes),
+                           ("matchups.json", matchups), ("bracket.json", bracket)]:
+        write_json(public_dir / filename, data)
+    return audit
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -1439,6 +1594,8 @@ def main() -> None:
         help="Only (re-)export this single season, e.g. --season 2026. "
         "Use this to refresh the current season without re-fetching history.",
     )
+    parser.add_argument("--playoffs-only", action="store_true",
+                        help="Refresh and validate playoff scores, lineups, bracket and settings only; requires existing season exports.")
     args = parser.parse_args()
 
     espn_s2, swid, league_id = load_config()
@@ -1462,6 +1619,14 @@ def main() -> None:
             print(f"[export] season {season}: FAILED to load ({reason})")
             load_failures.append((season, reason))
         time.sleep(REQUEST_DELAY_SECONDS)
+
+    if args.playoffs_only:
+        if load_failures:
+            raise SystemExit("Playoff refresh aborted: one or more seasons could not be loaded.")
+        for league in leagues:
+            audit = refresh_playoffs(league)
+            print(f"[export] season {league.year}: validated {audit['weekly_games']} playoff games, {audit['lineups']} lineups")
+        return
 
     # Build/refresh the stable owner-id map using every season we could
     # load (not just the ones in this run, if --season was used: the
@@ -1532,6 +1697,8 @@ def main() -> None:
         print(f"  season {s}: failed - {reason}")
     print(f"  seasons manifest (app/src/data/seasons.json): {seasons_manifest}")
     print(f"  last export manifest (app/src/data/last_export.json): pulled_at={pulled_at}")
+    if failures:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

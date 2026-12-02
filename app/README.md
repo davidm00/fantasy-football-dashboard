@@ -17,6 +17,32 @@ in-progress metrics are provisional, and outcome awards wait for final scores.
 Standings and matchup records exclude playoff games. Historical bracket rounds
 come from each season's settings and bracket data.
 
+Playoff rounds are not necessarily individual scoring weeks. In 2022, the
+semifinals span Weeks 15–16 and the championship spans Weeks 17–18. Settings
+preserve ESPN's `matchup_periods` mapping; each bracket round uses its first
+scoring week as `week` and includes `scoring_weeks`. Brackets display combined
+round scores and link to each weekly box score. Week/matchup pages and their
+social previews show that week's points and lineup, with explicit multiweek
+context. Rivalries count each completed round once using its aggregate result;
+manager scoring histories retain the individual weekly observations.
+Byes never count as meetings and have no invented opponent score.
+
+From the repository root, `scripts/.venv/bin/python scripts/export_league_data.py
+--playoffs-only` refreshes and validates postseason data for every exported season
+without changing owner mappings, transactions, regular-season results, or the
+full-export freshness timestamp. Add `--season 2022` to target one season.
+This requires the same ESPN credentials as a normal export. Completed playoff
+pairings, weekly points, starter-point sums, lineup coverage, and multiweek totals
+are validated against ESPN before postseason snapshots are written. A mismatch
+or unavailable completed lineup fails explicitly rather than publishing plausible
+but incorrect data. The normal exporter uses the same score normalization and
+validation; scheduled exports run the importer regression tests first.
+
+Importer tests: `scripts/.venv/bin/python -m unittest discover -s scripts -p
+'test_playoff_export.py'`. Frontend postseason coverage is in
+`tests/playoffs.test.tsx`, with generated social-preview checks in
+`tests/verify-link-previews.mjs`.
+
 Season Matchups defaults to Actual matchups, with an exclusive Schedule comparison
 view at `?tab=matchups&matchupView=schedule`. Standings Table and Cards include a
 sortable SOS metric: average actual opponent points with a schedule rank,

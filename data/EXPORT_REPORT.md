@@ -1,5 +1,50 @@
 # Export Verification Report
 
+## Postseason correction and source audit — December 2, 2026
+
+The original report below incorrectly treated ESPN matchup periods as scoring
+weeks for 2022. Its claim of complete 2022 coverage through Week 16 is superseded
+by this audit. Other historical counts below describe the older full export,
+not the current live-season snapshot.
+
+| Season | Scoring weeks | Playoff rounds | Verified non-bye weekly games | Verified team lineups |
+|--------|---------------|----------------|------------------------------|-----------------------|
+| 2022 | 15–18 | Semifinals 15–16; championship 17–18 | 20 | 40 |
+| 2023 | 15–16 | Two single-week rounds | 10 | 20 |
+| 2024 | 15–17 | Three single-week rounds | 17 | 36 (including 2 byes) |
+| 2025 | 15–17 | Three single-week rounds | 17 | 36 (including 2 byes) |
+| 2026 | 15–17 (scheduled) | Not started; no invented results | 0 | 0 |
+
+Authenticated ESPN requests verified all **64 completed weekly games and 132
+lineups** (128 non-bye lineups plus 4 bye-team lineups), including every consolation tier. Each finalized non-bye pairing was
+matched to its weekly `pointsByScoringPeriod`, and starter points reconciled to
+that week's score. Multiweek totals reconcile to ESPN's bracket `totalPoints`.
+Opening-round byes remain present in 2024/2025 without fake opponents or scores.
+All four completed champions agree with the exported final standings.
+
+The repaired 2022 championship is Devon (team 2) vs Joey (team 10):
+
+| Scoring week | Devon | Joey |
+|--------------|-------|------|
+| 17 | 87.60 | 103.16 |
+| 18 | 93.58 | 93.82 |
+| **Combined** | **181.18** | **196.98** |
+
+The importer now separates scoring weeks from matchup periods. Weekly exports
+contain weekly scores and lineups; bracket rounds retain aggregate scores and
+explicit scoring-week ranges. All historical postseason snapshots were refreshed
+with `scripts/export_league_data.py --playoffs-only`. Regular-season results,
+upcoming regular-season pairings, owner IDs, draft, trade, and transaction files
+were not refreshed. Raw local files and the full-export timestamp were not
+replaced by this postseason-only repair.
+
+Automated importer checks now reject missing or mismatched completed postseason
+games, unavailable lineups, starter-point discrepancies, and unreconciled
+multiweek totals. Frontend coverage checks every archived postseason pairing,
+round, bye, title, weekly detail fixture, and the multiweek rivalry-counting rules.
+
+## Original full-export report
+
 Generated from a real run of `scripts/export_league_data.py` against league
 `1371469314`, after the AUDIT.md remediation pass. Season discovery is
 **not** hardcoded: the script asks the current season for `previousSeasons`

@@ -139,7 +139,7 @@ export default function ManagerPage() {
         </section>
       </div>
       <section className="activity-view"><h2>{allTime ? "All-time" : season.year} finalized games</h2>
-        <p className="activity-note">Newest first. Unfinished games are excluded. {allTime ? "Playoff games are labeled and do not change the regular-season record." : "Regular-season meetings only."}</p>
+        <p className="activity-note">Newest first. Unfinished games are excluded. {allTime ? "Playoff entries show weekly scores and do not change the regular-season record. Rivalries count multiweek rounds once using combined scores." : "Regular-season meetings only."}</p>
         <div className="activity-feed">{games.map((game) => <article className="activity-item" key={`${game.season.year}-${game.week}`}>
           <h3>{allTime && `${game.season.year} `}Week {game.week}{game.playoff && " · Playoffs"} · {game.result} vs <TeamManagerLinks season={game.season} teamId={game.opponentId} /></h3>
           <p>{game.score.toFixed(2)} – {game.opponentScore.toFixed(2)}</p>

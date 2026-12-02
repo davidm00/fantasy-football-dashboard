@@ -18,11 +18,11 @@ export default function RivalryDetail({ manager, rival, meetings, scope }: {
       <article><span>Trades together</span><strong>{rival.trades}</strong><small>{rival.trades ? "Recorded in this scope" : "None recorded in this scope"}</small></article>
     </div>
     <h3>Every meeting</h3>
-    <p className="activity-note">Results and scores from {manager.name}'s perspective.</p>
+    <p className="activity-note">Results and scores from {manager.name}'s perspective. Multiweek playoff rounds count as one meeting using the combined score.</p>
     <ol className="rivalry-meetings">{meetings.map((game) => <li key={`${game.year}-${game.week}`}>
-      <Link className="rivalry-meeting-link" to={game.path}><span>{game.year} W{game.week}</span><strong className={game.result === "W" ? "rivalry-result-win" : game.result === "L" ? "rivalry-result-loss" : ""}>{game.result}</strong>
+      <Link className="rivalry-meeting-link" to={game.path}><span>{game.year} W{game.scoringWeeks.join("–")}</span><strong className={game.result === "W" ? "rivalry-result-win" : game.result === "L" ? "rivalry-result-loss" : ""}>{game.result}</strong>
         <span>{game.score.toFixed(1)} – {game.opponentScore.toFixed(1)}</span>{game.playoff && <small>Playoffs</small>}
-        <span className="rivalry-meeting-open">View matchup →</span></Link>
+        <span className="rivalry-meeting-open">{game.scoringWeeks.length > 1 ? `View Week ${game.week} →` : "View matchup →"}</span></Link>
     </li>)}</ol>
     <Link className="section-route-link activity-cta" to={`/managers/${rival.id}?season=${scope}`}>Open {rival.name}'s profile →</Link>
   </>;

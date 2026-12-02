@@ -41,6 +41,9 @@ jobs:
           LEAGUE_ID: ${{ secrets.LEAGUE_ID }}
         run: python check_espn_connection.py
 
+      - name: Test playoff export period and score handling
+        run: python -m unittest discover -s scripts -p 'test_playoff_export.py'
+
       - name: Run full export
         working-directory: scripts
         env:

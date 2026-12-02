@@ -5,6 +5,9 @@
   "rounds": [
     {
       "week": 15,
+      "scoring_weeks": [
+        15
+      ],
       "games": [
         {
           "tier": "WINNERS_BRACKET",
@@ -73,6 +76,9 @@
     },
     {
       "week": 16,
+      "scoring_weeks": [
+        16
+      ],
       "games": [
         {
           "tier": "WINNERS_BRACKET",
@@ -132,6 +138,9 @@
     },
     {
       "week": 17,
+      "scoring_weeks": [
+        17
+      ],
       "games": [
         {
           "tier": "WINNERS_BRACKET",

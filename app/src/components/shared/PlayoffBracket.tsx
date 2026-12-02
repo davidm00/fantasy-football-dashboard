@@ -2,7 +2,7 @@ import type { BracketGame, Team } from "../../models/models";
 import { Link } from "react-router";
 import type { HomeSeasonData } from "../../routes/loader";
 import { getTeam } from "../../utils/homeViewUtils";
-import { getPlayoffRounds } from "../../utils/playoffRounds";
+import { formatScoringWeeks, getPlayoffRounds, getRoundScoringWeeks } from "../../utils/playoffRounds";
 
 type BracketSeason = Pick<
   HomeSeasonData,
@@ -56,28 +56,35 @@ function BracketRoundColumn({
   seeds: Team[];
 }) {
   const round = season.bracket.rounds.find((item) => item.week === week);
+  const scoringWeeks = getRoundScoringWeeks(season.settings, season.bracket, week);
   const games = round?.games.filter(
     (game) => game.tier === "WINNERS_BRACKET",
   );
-  const getDetailPath = (game: BracketGame) => {
-    if (game.is_bye) return undefined;
-    const boxScore = season.box_scores.find(
-      (boxScore) =>
-        boxScore.week === week &&
-        ((boxScore.home_team_id === game.home_team_id &&
-          boxScore.away_team_id === game.away_team_id) ||
-         (boxScore.home_team_id === game.away_team_id &&
-          boxScore.away_team_id === game.home_team_id)),
-    );
-    return boxScore
-      ? `/seasons/${season.year}/weeks/${week}/matchups/${boxScore.home_team_id}/${boxScore.away_team_id}`
-      : undefined;
+  const getDetailPaths = (game: BracketGame) => {
+    if (game.is_bye) return [];
+    return scoringWeeks.map((scoringWeek) => {
+      const boxScore = season.box_scores.find(
+        (boxScore) =>
+          boxScore.week === scoringWeek &&
+          ((boxScore.home_team_id === game.home_team_id &&
+            boxScore.away_team_id === game.away_team_id) ||
+           (boxScore.home_team_id === game.away_team_id &&
+            boxScore.away_team_id === game.home_team_id)),
+      );
+      return {
+        week: scoringWeek,
+        path: boxScore
+          ? `/seasons/${season.year}/weeks/${scoringWeek}/matchups/${boxScore.home_team_id}/${boxScore.away_team_id}`
+          : undefined,
+      };
+    });
   };
 
   return (
     <div className="home-bracket-round">
       <h3>{label}</h3>
-      <span>Week {week}</span>
+      <span>{formatScoringWeeks(scoringWeeks)}</span>
+      {scoringWeeks.length > 1 && <p className="home-panel-note">Combined scores across this round.</p>}
       <div>
         {games?.length
           ? games.map((game, index) => (
@@ -85,7 +92,7 @@ function BracketRoundColumn({
                 key={`${week}-${game.home_team_id}-${game.away_team_id}-${index}`}
                 game={game}
                 teams={season.teams}
-                detailTo={getDetailPath(game)}
+                details={getDetailPaths(game)}
               />
             ))
           : getPlaceholderBracketGames(roundIndex, roundCount, seeds).map(
@@ -109,11 +116,11 @@ function BracketRoundColumn({
 function BracketGameCard({
   game,
   teams,
-  detailTo,
+  details,
 }: {
   game: BracketGame;
   teams: Team[];
-  detailTo?: string;
+  details: { week: number; path: string | undefined }[];
 }) {
   const home = game.home_team_id
     ? getTeam(teams, game.home_team_id)
@@ -136,10 +143,11 @@ function BracketGameCard({
         </strong>
       )}
       <small>{game.is_bye ? "Advances automatically" : "Playoff game"}</small>
-      {detailTo && <Link to={detailTo}>See the box score</Link>}
-      {!game.is_bye && !detailTo && (
-        <small>Box score not available for this pairing.</small>
-      )}
+      {details.map(({ week, path }) => path
+        ? <Link key={week} to={path} aria-label={`Week ${week} box score: ${home?.team_name ?? "TBD"} vs ${away?.team_name ?? "TBD"}`}>
+            Week {week} box score
+          </Link>
+        : <small key={week}>Week {week} box score not available for this pairing.</small>)}
     </article>
   );
 }

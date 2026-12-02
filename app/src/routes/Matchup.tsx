@@ -18,6 +18,7 @@ import RouteErrorPage from "./RouteErrorPage";
 import { RosterPlayer, RosterSlot } from "../components/shared/RosterTable";
 import { SortButton, type SortDirection } from "../components/shared/SortHeader";
 import { compareTableValues } from "../hooks/useTableSort";
+import PlayoffRoundContext from "../components/shared/PlayoffRoundContext";
 
 type LineupSortKey = "slot" | "home" | "homePoints" | "awayPoints" | "away";
 type LineupSort = { key: LineupSortKey; direction: SortDirection };
@@ -352,6 +353,8 @@ function Matchup() {
               : `Records entering Week ${week}, through finalized Week ${data.recordsThroughWeek}.`}
         {status !== "final" && " Scores are provisional."}
       </p>
+
+      <PlayoffRoundContext season={season} week={week} matchup={matchup} />
 
       {(data.closestGame || selfInflictedManager || data.matchupInsight) && (
         <section className="matchup-story">

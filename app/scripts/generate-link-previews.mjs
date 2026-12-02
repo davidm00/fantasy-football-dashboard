@@ -282,6 +282,11 @@ for (const year of seasons) {
   });
 
   for (const matchupWeek of matchupWeeks) {
+    const roundWeeks = Object.values(settings.matchup_periods ?? {})
+      .find((weeks) => weeks.includes(matchupWeek.week)) ?? [matchupWeek.week];
+    const roundContext = roundWeeks.length > 1
+      ? ` Weekly scores only; this playoff round spans weeks ${roundWeeks.toSorted((a, b) => a - b).join("–")}.`
+      : "";
     const weekRoute = `${seasonRoute}/weeks/${matchupWeek.week}`;
     const weekImageRoute =
       `/link-previews/seasons/${year}/weeks/${matchupWeek.week}.png`;
@@ -300,7 +305,7 @@ for (const year of seasons) {
       imageRoute: weekImageRoute,
       metadata: {
         title: `${year} Week ${matchupWeek.week} | Ian Book Believers`,
-        description: `See all ${gameCount} matchups and scores from week ${matchupWeek.week} of the ${year} season.`,
+        description: `See all ${gameCount} matchups and scores from week ${matchupWeek.week} of the ${year} season.${roundContext}`,
         imageAlt: `Ian Book Believers ${year} week ${matchupWeek.week} preview`,
       },
       image: {
@@ -343,7 +348,7 @@ for (const year of seasons) {
         imageRoute: matchupImageRoute,
         metadata: {
           title: `${homeName} vs ${awayName} | ${year} Week ${matchupWeek.week}`,
-          description: `${homeName} ${formatScore(boxScore.home_score)}, ${awayName} ${formatScore(boxScore.away_score)} — ${status} in week ${matchupWeek.week} of the ${year} season.`,
+          description: `${homeName} ${formatScore(boxScore.home_score)}, ${awayName} ${formatScore(boxScore.away_score)} — ${status} in week ${matchupWeek.week} of the ${year} season.${roundContext}`,
           imageAlt: `${homeName} versus ${awayName}, ${score}, ${year} week ${matchupWeek.week}`,
         },
         image: {

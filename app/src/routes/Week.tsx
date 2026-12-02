@@ -14,6 +14,7 @@ import { getStanding } from "../utils/teamHelper";
 import RouteErrorPage from "./RouteErrorPage";
 import type { WeekLoaderData } from "./loader";
 import { getAvailableWeeks } from "../utils/homeViewUtils";
+import PlayoffRoundContext from "../components/shared/PlayoffRoundContext";
 
 export function WeekErrorBoundary() {
   const error = useRouteError();
@@ -153,6 +154,7 @@ function Week() {
         </nav>
       </header>
 
+      <PlayoffRoundContext season={season} week={week} />
       <section className="week-matchups" aria-labelledby="week-matchups-title">
         <div className="home-section-heading">
           <h2 id="week-matchups-title">Week {week} matchups</h2>

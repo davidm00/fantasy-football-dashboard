@@ -17,6 +17,15 @@ const filesUnder = async (folder) => {
   ))).flat();
 };
 
+test("recovered 2022 championship previews show weekly scores, not aggregate round scores", async () => {
+  for (const [week, home, away] of [[17, "87.60", "103.16"], [18, "93.58", "93.82"]]) {
+    const html = await readFile(path.join(distRoot, `seasons/2022/weeks/${week}/matchups/2/10.html`), "utf8");
+    assert.ok(html.includes(`Devon ${home}, Joey ${away}`));
+    assert.ok(html.includes("playoff round spans weeks 17–18"));
+    assert.ok(!html.includes("Devon 181.18, Joey 196.98"));
+  }
+});
+
 test("every usable manager/trade/season/week/matchup route has crawlable HTML and a valid hashed PNG", async () => {
   let expected = seasons.length;
   const owners = new Set();

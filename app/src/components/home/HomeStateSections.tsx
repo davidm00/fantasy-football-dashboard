@@ -260,7 +260,7 @@ export function SeasonOverSection({
           </p>
         </div>
         <div className="home-title-game">
-          <span>Championship · Week {championship.week ?? "—"}</span>
+          <span>Championship · {championship.weekLabel}</span>
           <strong>
             {champion?.team_name ?? "Champion"}{" "}
             <b>{championship.championScore ?? "—"}</b>

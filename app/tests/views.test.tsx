@@ -155,11 +155,13 @@ describe("audit view regressions", () => {
 
   it("does not invent a box-score link when the archived pairing is missing", () => {
     const season = loadSeason(2022);
+    season.box_scores = season.box_scores.filter(({ week }) => week !== 18);
     function BracketFixture() {
       return <PlayoffBracket season={season} seeds={season.teams.slice(0, 4)} />;
     }
     const markup = renderRoute(BracketFixture);
-    expect(markup).toContain("Box score not available for this pairing.");
+    expect(markup).toContain("Week 18 box score not available for this pairing.");
+    expect(markup).toContain("/seasons/2022/weeks/17/matchups/2/10");
     expect(markup).not.toContain("/seasons/2022/weeks/16/matchups/2/10");
   });
 

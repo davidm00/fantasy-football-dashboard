@@ -47,6 +47,7 @@ export type Settings = {
   team_count: number;
   regular_season_length: number;
   playoff_weeks: number[];
+  matchup_periods?: Record<string, number[]>;
   current_week: number;
   roster_slots: Record<string, number>;
   week_status: Record<string, WeekStatus>;
@@ -112,6 +113,7 @@ export type BracketChampion = {
 
 export type BracketRound = {
   week: number;
+  scoring_weeks?: number[];
   games: BracketGame[];
 };
 

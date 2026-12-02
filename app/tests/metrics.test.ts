@@ -196,8 +196,15 @@ describe("hindsight substitutions", () => {
 });
 
 describe("historical playoff and record context", () => {
-  it.each([2022, 2023])("renders only the two real playoff rounds in %s", (year) => {
-    const season = loadSeason(year);
+  it("renders two multiweek playoff rounds in 2022", () => {
+    const season = loadSeason(2022);
+    expect(getPlayoffRounds(season.settings, season.bracket)).toEqual([
+      { week: 15, label: "Semifinals" }, { week: 17, label: "Championship" },
+    ]);
+  });
+
+  it("renders two single-week playoff rounds in 2023", () => {
+    const season = loadSeason(2023);
     expect(getPlayoffRounds(season.settings, season.bracket)).toEqual([
       { week: 15, label: "Semifinals" }, { week: 16, label: "Championship" },
     ]);
