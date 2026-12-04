@@ -9567,5 +9567,251 @@
         "to_team_id": 0
       }
     ]
+  },
+  {
+    "id": "a3a847f3-be8f-4610-85ad-acd3539ad46f",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Laplace  Souljas",
+    "scoring_period": 17,
+    "date": 1672262370917,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16030,
+        "player_name": "Jaguars D/ST",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": -16007,
+        "player_name": "Broncos D/ST",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "c18705fb-e67f-4de7-90e7-6948852ab3cf",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Team Great Greeks",
+    "scoring_period": 17,
+    "date": 1672245735092,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4361741,
+        "player_name": "Brock Purdy",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": -16026,
+        "player_name": "Seahawks D/ST",
+        "from_team_id": 10,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "568a857c-a72c-492b-9edd-2cf8837aed10",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 9,
+    "team_name": "Tanking for #1 Overall",
+    "scoring_period": 17,
+    "date": 1672274964825,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 16731,
+        "player_name": "Brandin Cooks",
+        "from_team_id": 0,
+        "to_team_id": 9
+      },
+      {
+        "type": "DROP",
+        "player_id": 4372485,
+        "player_name": "Rondale Moore",
+        "from_team_id": 9,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "ab52cd6f-f9ff-4187-a141-8041b1bc9239",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Laplace  Souljas",
+    "scoring_period": 17,
+    "date": 1672286174739,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4372071,
+        "player_name": "Hassan Haskins",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": 4240455,
+        "player_name": "Deon Jackson",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "fb7f5df1-ec83-415b-bffe-e53a41e4622b",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Slums Pipe",
+    "scoring_period": 17,
+    "date": 1672281554067,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 14881,
+        "player_name": "Russell Wilson",
+        "from_team_id": 0,
+        "to_team_id": 3
+      }
+    ]
+  },
+  {
+    "id": "734bc00e-1bd1-4332-b03d-72b564884468",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Slums Pipe",
+    "scoring_period": 17,
+    "date": 1672337581760,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4379399,
+        "player_name": "James Cook",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 16799,
+        "player_name": "Allen Robinson II",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "0f01916c-cdaf-439e-af75-49fe6e517cec",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 1,
+    "team_name": "Brady is a  Bum",
+    "scoring_period": 17,
+    "date": 1672409810128,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4035886,
+        "player_name": "Khalil Herbert",
+        "from_team_id": 0,
+        "to_team_id": 1
+      }
+    ]
+  },
+  {
+    "id": "f92fee4f-d8d8-46ed-9e12-de2f95fe5202",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Laplace  Souljas",
+    "scoring_period": 17,
+    "date": 1672262403851,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 3930086,
+        "player_name": "Dawson Knox",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": 3918639,
+        "player_name": "Gerald Everett",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "e7ccb2a0-35f1-45e8-8449-0e5bdc998661",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Laplace  Souljas",
+    "scoring_period": 18,
+    "date": 1673119805400,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16004,
+        "player_name": "Bengals D/ST",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": -16030,
+        "player_name": "Jaguars D/ST",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "271ebd9c-3467-401b-a8dd-4638c6fd9c3e",
+    "type": "FREEAGENT",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Laplace  Souljas",
+    "scoring_period": 18,
+    "date": 1673119782959,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4032473,
+        "player_name": "Rashid Shaheed",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": 4567156,
+        "player_name": "Treylon Burks",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
   }
 ]
