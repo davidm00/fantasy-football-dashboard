@@ -14148,6 +14148,58 @@
     ]
   },
   {
+    "id": "9a1f35b5-dae3-49eb-a334-3bb6f536a868",
+    "type": "WAIVER",
+    "status": "FAILED_INVALIDPLAYERSOURCE",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796490021814,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4682648,
+        "player_name": "Malachi Fields",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 4431268,
+        "player_name": "Chimere Dike",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "32c5b381-5dc7-40ab-80bd-6ac54bd73e1f",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796576403414,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4600981,
+        "player_name": "Pat Bryant",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 4431268,
+        "player_name": "Chimere Dike",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
     "id": "a95eeb55-6e90-43db-b1c1-e48f495fafce",
     "type": "WAIVER",
     "status": "CANCELED",
@@ -14169,6 +14221,32 @@
         "player_id": 4432710,
         "player_name": "TreVeyon Henderson",
         "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "51eb9e3a-cd4d-4a63-b748-a304415e4b6e",
+    "type": "WAIVER",
+    "status": "CANCELED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796576186499,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 5082424,
+        "player_name": "Dominic Zvada",
+        "from_team_id": 0,
+        "to_team_id": 6
+      },
+      {
+        "type": "DROP",
+        "player_id": 4686422,
+        "player_name": "Xavier Hutchinson",
+        "from_team_id": 6,
         "to_team_id": 0
       }
     ]
@@ -14200,32 +14278,6 @@
     ]
   },
   {
-    "id": "a3c493f4-4de2-402b-acac-6b30cc061440",
-    "type": "WAIVER",
-    "status": "EXECUTED",
-    "team_id": 6,
-    "team_name": "Go Get Some Wins Bro",
-    "scoring_period": 13,
-    "date": 1796230903596,
-    "bid_amount": 0,
-    "items": [
-      {
-        "type": "ADD",
-        "player_id": 4870998,
-        "player_name": "Josiah Trotter",
-        "from_team_id": 0,
-        "to_team_id": 6
-      },
-      {
-        "type": "DROP",
-        "player_id": 4428863,
-        "player_name": "Evan Williams",
-        "from_team_id": 6,
-        "to_team_id": 0
-      }
-    ]
-  },
-  {
     "id": "b5dd7775-f39a-4706-9d75-a89ff563e007",
     "type": "WAIVER",
     "status": "EXECUTED",
@@ -14247,6 +14299,32 @@
         "player_id": 4432710,
         "player_name": "TreVeyon Henderson",
         "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "16939c00-5c32-46d0-a677-c779fbc04519",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 8,
+    "team_name": "Team Mickey Mouse",
+    "scoring_period": 13,
+    "date": 1796576403413,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4883647,
+        "player_name": "Elic Ayomanor",
+        "from_team_id": 0,
+        "to_team_id": 8
+      },
+      {
+        "type": "DROP",
+        "player_id": 4685512,
+        "player_name": "Jadarian Price",
+        "from_team_id": 8,
         "to_team_id": 0
       }
     ]
@@ -14278,6 +14356,32 @@
     ]
   },
   {
+    "id": "a6fe6414-1bfd-4dc2-a72b-e47511ef5ad8",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 13,
+    "date": 1796403608414,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4430871,
+        "player_name": "Sean Tucker",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": 4429023,
+        "player_name": "MarShawn Lloyd",
+        "from_team_id": 10,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
     "id": "e6980502-4fb6-4cab-90fe-aa25d5938c8a",
     "type": "WAIVER",
     "status": "EXECUTED",
@@ -14300,25 +14404,6 @@
         "player_name": "Deshaun Watson",
         "from_team_id": 3,
         "to_team_id": 0
-      }
-    ]
-  },
-  {
-    "id": "83269173-257c-49ce-b8a0-c45ac1142005",
-    "type": "WAIVER",
-    "status": "FAILED_ROSTERLIMIT",
-    "team_id": 1,
-    "team_name": "Kill Me Before",
-    "scoring_period": 13,
-    "date": 1796317211307,
-    "bid_amount": 0,
-    "items": [
-      {
-        "type": "ADD",
-        "player_id": 4567156,
-        "player_name": "Treylon Burks",
-        "from_team_id": 0,
-        "to_team_id": 1
       }
     ]
   },
@@ -14349,6 +14434,32 @@
     ]
   },
   {
+    "id": "e9cc719d-e517-4e6f-8ea4-a3ade5e66373",
+    "type": "WAIVER",
+    "status": "CANCELED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796576178165,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 17372,
+        "player_name": "Chris Boswell",
+        "from_team_id": 0,
+        "to_team_id": 6
+      },
+      {
+        "type": "DROP",
+        "player_id": 4686422,
+        "player_name": "Xavier Hutchinson",
+        "from_team_id": 6,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
     "id": "95a98a50-297f-45f4-b8ff-df10fb1cc420",
     "type": "WAIVER",
     "status": "EXECUTED",
@@ -14362,6 +14473,453 @@
         "type": "ADD",
         "player_id": 2977187,
         "player_name": "Cooper Kupp",
+        "from_team_id": 0,
+        "to_team_id": 1
+      }
+    ]
+  },
+  {
+    "id": "e1138625-89f2-4072-8ba2-3a146fea2761",
+    "type": "WAIVER",
+    "status": "FAILED_AUCTIONBUDGETEXCEEDED",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796230903595,
+    "bid_amount": 2,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4685504,
+        "player_name": "Sam Roush",
+        "from_team_id": 0,
+        "to_team_id": 1
+      },
+      {
+        "type": "DROP",
+        "player_id": 4430539,
+        "player_name": "Brenton Strange",
+        "from_team_id": 1,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "25c560cc-4231-47d0-9a2d-8f0e59f6c2e8",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796576403415,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 17372,
+        "player_name": "Chris Boswell",
+        "from_team_id": 0,
+        "to_team_id": 6
+      },
+      {
+        "type": "DROP",
+        "player_id": 4360698,
+        "player_name": "Joe Milton III",
+        "from_team_id": 6,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "ff27f3cd-01b3-465a-af74-92abf49369fc",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Cancun in 6",
+    "scoring_period": 13,
+    "date": 1796576403413,
+    "bid_amount": 1,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16002,
+        "player_name": "Bills D/ST",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": -16030,
+        "player_name": "Jaguars D/ST",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "bc882910-0d23-4d1b-acd1-0dc955ec40aa",
+    "type": "WAIVER",
+    "status": "FAILED_PLAYERALREADYDROPPED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796576403415,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 5082424,
+        "player_name": "Dominic Zvada",
+        "from_team_id": 0,
+        "to_team_id": 6
+      },
+      {
+        "type": "DROP",
+        "player_id": 4360698,
+        "player_name": "Joe Milton III",
+        "from_team_id": 6,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "82ed659b-4c2f-4b47-b16e-86694e98f1b6",
+    "type": "WAIVER",
+    "status": "FAILED_INVALIDPLAYERSOURCE",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796490021815,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4682648,
+        "player_name": "Malachi Fields",
+        "from_team_id": 0,
+        "to_team_id": 1
+      },
+      {
+        "type": "DROP",
+        "player_id": 2977187,
+        "player_name": "Cooper Kupp",
+        "from_team_id": 1,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "9012c7e7-2b83-4b80-b359-baea9316219a",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796317211307,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4241985,
+        "player_name": "J.K. Dobbins",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 4361411,
+        "player_name": "Pat Freiermuth",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "ab0f1108-2daa-4b17-b45a-fe081259d768",
+    "type": "WAIVER",
+    "status": "FAILED_PLAYERALREADYDROPPED",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796403608414,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4685504,
+        "player_name": "Sam Roush",
+        "from_team_id": 0,
+        "to_team_id": 1
+      },
+      {
+        "type": "DROP",
+        "player_id": 4430539,
+        "player_name": "Brenton Strange",
+        "from_team_id": 1,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "088359c6-9e27-4d56-84d3-354cae7fb1d5",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 2,
+    "team_name": "Smack That Ahh",
+    "scoring_period": 13,
+    "date": 1796317211306,
+    "bid_amount": 10,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4361529,
+        "player_name": "Isiah Pacheco",
+        "from_team_id": 0,
+        "to_team_id": 2
+      },
+      {
+        "type": "DROP",
+        "player_id": 4362081,
+        "player_name": "Cameron Dicker",
+        "from_team_id": 2,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "363031ee-ec07-4861-95ae-3d2ffe89bb56",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796317211307,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16009,
+        "player_name": "Packers D/ST",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": -16019,
+        "player_name": "Giants D/ST",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "f124e642-06e7-4861-9890-ea3ed70eceb6",
+    "type": "WAIVER",
+    "status": "CANCELED",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796542358260,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4887558,
+        "player_name": "Emanuel Wilson",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 4431268,
+        "player_name": "Chimere Dike",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "fa5a6ef3-3901-4412-83d9-2a052cdcf9ba",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 5,
+    "team_name": "Cancun in 6",
+    "scoring_period": 13,
+    "date": 1796403608413,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4243331,
+        "player_name": "Cade Otton",
+        "from_team_id": 0,
+        "to_team_id": 5
+      },
+      {
+        "type": "DROP",
+        "player_id": 3116365,
+        "player_name": "Mark Andrews",
+        "from_team_id": 5,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "82eb4f44-cbc6-4419-9156-9e54c5007b7b",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 10,
+    "team_name": "Scam Little",
+    "scoring_period": 13,
+    "date": 1796403608412,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 2576336,
+        "player_name": "Ameer Abdullah",
+        "from_team_id": 0,
+        "to_team_id": 10
+      },
+      {
+        "type": "DROP",
+        "player_id": 3886598,
+        "player_name": "Jauan Jennings",
+        "from_team_id": 10,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "a3c493f4-4de2-402b-acac-6b30cc061440",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796230903596,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4870998,
+        "player_name": "Josiah Trotter",
+        "from_team_id": 0,
+        "to_team_id": 6
+      },
+      {
+        "type": "DROP",
+        "player_id": 4428863,
+        "player_name": "Evan Williams",
+        "from_team_id": 6,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "b854675e-aa90-454f-9dec-14f2597ff96a",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796403608413,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 3116164,
+        "player_name": "Mike Gesicki",
+        "from_team_id": 0,
+        "to_team_id": 1
+      },
+      {
+        "type": "DROP",
+        "player_id": 4430539,
+        "player_name": "Brenton Strange",
+        "from_team_id": 1,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "eec3ee16-0d63-45f5-ac45-6a8d3caf6d1f",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796490021814,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4682648,
+        "player_name": "Malachi Fields",
+        "from_team_id": 0,
+        "to_team_id": 6
+      }
+    ]
+  },
+  {
+    "id": "8481ceaf-5349-4732-bf36-7613fcf762c6",
+    "type": "WAIVER",
+    "status": "FAILED_ROSTERLIMIT",
+    "team_id": 6,
+    "team_name": "Go Get Some Wins Bro",
+    "scoring_period": 13,
+    "date": 1796490021815,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 5082424,
+        "player_name": "Dominic Zvada",
+        "from_team_id": 0,
+        "to_team_id": 6
+      }
+    ]
+  },
+  {
+    "id": "f5eb0666-5a37-44bc-8266-df5e79d5d1e2",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 3,
+    "team_name": "Weeenie Monarch",
+    "scoring_period": 13,
+    "date": 1796576403415,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4887558,
+        "player_name": "Emanuel Wilson",
+        "from_team_id": 0,
+        "to_team_id": 3
+      },
+      {
+        "type": "DROP",
+        "player_id": 4428718,
+        "player_name": "Tre Tucker",
+        "from_team_id": 3,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "83269173-257c-49ce-b8a0-c45ac1142005",
+    "type": "WAIVER",
+    "status": "FAILED_ROSTERLIMIT",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796317211307,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4567156,
+        "player_name": "Treylon Burks",
         "from_team_id": 0,
         "to_team_id": 1
       }
@@ -14389,32 +14947,6 @@
         "player_id": 4361411,
         "player_name": "Pat Freiermuth",
         "from_team_id": 3,
-        "to_team_id": 0
-      }
-    ]
-  },
-  {
-    "id": "e1138625-89f2-4072-8ba2-3a146fea2761",
-    "type": "WAIVER",
-    "status": "FAILED_AUCTIONBUDGETEXCEEDED",
-    "team_id": 1,
-    "team_name": "Kill Me Before",
-    "scoring_period": 13,
-    "date": 1796230903595,
-    "bid_amount": 2,
-    "items": [
-      {
-        "type": "ADD",
-        "player_id": 4685504,
-        "player_name": "Sam Roush",
-        "from_team_id": 0,
-        "to_team_id": 1
-      },
-      {
-        "type": "DROP",
-        "player_id": 4430539,
-        "player_name": "Brenton Strange",
-        "from_team_id": 1,
         "to_team_id": 0
       }
     ]
@@ -14467,32 +14999,6 @@
         "player_id": 3116164,
         "player_name": "Mike Gesicki",
         "from_team_id": 6,
-        "to_team_id": 0
-      }
-    ]
-  },
-  {
-    "id": "9012c7e7-2b83-4b80-b359-baea9316219a",
-    "type": "WAIVER",
-    "status": "EXECUTED",
-    "team_id": 3,
-    "team_name": "Weeenie Monarch",
-    "scoring_period": 13,
-    "date": 1796317211307,
-    "bid_amount": 0,
-    "items": [
-      {
-        "type": "ADD",
-        "player_id": 4241985,
-        "player_name": "J.K. Dobbins",
-        "from_team_id": 0,
-        "to_team_id": 3
-      },
-      {
-        "type": "DROP",
-        "player_id": 4361411,
-        "player_name": "Pat Freiermuth",
-        "from_team_id": 3,
         "to_team_id": 0
       }
     ]
@@ -14562,27 +15068,27 @@
     ]
   },
   {
-    "id": "088359c6-9e27-4d56-84d3-354cae7fb1d5",
+    "id": "8a41b469-6ada-4434-b042-5eb2de7d8434",
     "type": "WAIVER",
     "status": "EXECUTED",
-    "team_id": 2,
-    "team_name": "Smack That Ahh",
+    "team_id": 5,
+    "team_name": "Cancun in 6",
     "scoring_period": 13,
-    "date": 1796317211306,
-    "bid_amount": 10,
+    "date": 1796490021813,
+    "bid_amount": 7,
     "items": [
       {
         "type": "ADD",
-        "player_id": 4361529,
-        "player_name": "Isiah Pacheco",
+        "player_id": 4040761,
+        "player_name": "Devin Singletary",
         "from_team_id": 0,
-        "to_team_id": 2
+        "to_team_id": 5
       },
       {
         "type": "DROP",
-        "player_id": 4362081,
-        "player_name": "Cameron Dicker",
-        "from_team_id": 2,
+        "player_id": 4432773,
+        "player_name": "Brian Thomas Jr.",
+        "from_team_id": 5,
         "to_team_id": 0
       }
     ]
@@ -14607,28 +15113,73 @@
     ]
   },
   {
-    "id": "363031ee-ec07-4861-95ae-3d2ffe89bb56",
+    "id": "a09fbce9-98c9-46f8-a220-7223996d9145",
     "type": "WAIVER",
     "status": "EXECUTED",
-    "team_id": 3,
-    "team_name": "Weeenie Monarch",
+    "team_id": 10,
+    "team_name": "Scam Little",
     "scoring_period": 13,
-    "date": 1796317211307,
+    "date": 1796576403414,
     "bid_amount": 0,
     "items": [
       {
         "type": "ADD",
-        "player_id": -16009,
-        "player_name": "Packers D/ST",
+        "player_id": 3050073,
+        "player_name": "Foyesade Oluokun",
         "from_team_id": 0,
-        "to_team_id": 3
+        "to_team_id": 10
       },
       {
         "type": "DROP",
-        "player_id": -16019,
-        "player_name": "Giants D/ST",
-        "from_team_id": 3,
+        "player_id": 4685724,
+        "player_name": "Will Anderson Jr.",
+        "from_team_id": 10,
         "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "06cfa176-c577-4e55-a3cd-6db2f8b66355",
+    "type": "WAIVER",
+    "status": "EXECUTED",
+    "team_id": 1,
+    "team_name": "Kill Me Before",
+    "scoring_period": 13,
+    "date": 1796576403414,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": 4567156,
+        "player_name": "Treylon Burks",
+        "from_team_id": 0,
+        "to_team_id": 1
+      },
+      {
+        "type": "DROP",
+        "player_id": 2977187,
+        "player_name": "Cooper Kupp",
+        "from_team_id": 1,
+        "to_team_id": 0
+      }
+    ]
+  },
+  {
+    "id": "a63c4db9-585a-41ec-b4d9-8708cb57e2ff",
+    "type": "WAIVER",
+    "status": "CANCELED",
+    "team_id": 12,
+    "team_name": "Certfied Mid",
+    "scoring_period": 13,
+    "date": 1796590624952,
+    "bid_amount": 0,
+    "items": [
+      {
+        "type": "ADD",
+        "player_id": -16022,
+        "player_name": "Cardinals D/ST",
+        "from_team_id": 0,
+        "to_team_id": 12
       }
     ]
   }
