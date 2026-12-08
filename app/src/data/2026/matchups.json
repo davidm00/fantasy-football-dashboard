@@ -505,23 +505,23 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "matchups": [
       {
         "home_team_id": 4,
-        "home_score": 116.3,
+        "home_score": 129.25,
         "away_team_id": 6,
         "away_score": 105.4
       },
       {
         "home_team_id": 5,
-        "home_score": 116.35,
+        "home_score": 142.25,
         "away_team_id": 12,
         "away_score": 159.05
       },
       {
         "home_team_id": 7,
-        "home_score": 120.35,
+        "home_score": 127.95,
         "away_team_id": 1,
         "away_score": 98.3
       },
@@ -529,17 +529,17 @@
         "home_team_id": 11,
         "home_score": 126.85,
         "away_team_id": 3,
-        "away_score": 108.95
+        "away_score": 116.6
       },
       {
         "home_team_id": 8,
-        "home_score": 97.35,
+        "home_score": 104.1,
         "away_team_id": 2,
-        "away_score": 148.05
+        "away_score": 153.35
       },
       {
         "home_team_id": 9,
-        "home_score": 123.5,
+        "home_score": 166.6,
         "away_team_id": 10,
         "away_score": 68.2
       }

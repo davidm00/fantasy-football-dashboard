@@ -3,120 +3,120 @@
     "team_id": 4,
     "team_name": "Realistic Path To 6-0",
     "final_standing": 0,
-    "wins": 11,
+    "wins": 12,
     "losses": 1,
     "ties": 0,
-    "points_for": 1904.6000000000001,
-    "points_against": 1650.15
+    "points_for": 2033.8500000000001,
+    "points_against": 1755.55
   },
   {
     "team_id": 2,
     "team_name": "Smack That Ahh",
     "final_standing": 0,
-    "wins": 10,
+    "wins": 11,
     "losses": 2,
     "ties": 0,
-    "points_for": 1878.35,
-    "points_against": 1677.75
+    "points_for": 2031.6999999999998,
+    "points_against": 1781.85
   },
   {
     "team_id": 7,
     "team_name": "Chase ma Ballz",
     "final_standing": 0,
-    "wins": 9,
+    "wins": 10,
     "losses": 3,
     "ties": 0,
-    "points_for": 1946.5500000000002,
-    "points_against": 1606.3
+    "points_for": 2074.5,
+    "points_against": 1704.6
   },
   {
     "team_id": 1,
     "team_name": "Kill Me Before",
     "final_standing": 0,
     "wins": 6,
-    "losses": 6,
+    "losses": 7,
     "ties": 0,
-    "points_for": 1813.5,
-    "points_against": 1683.0
+    "points_for": 1911.8,
+    "points_against": 1810.95
   },
   {
     "team_id": 3,
     "team_name": "Weeenie Monarch",
     "final_standing": 0,
     "wins": 6,
-    "losses": 6,
+    "losses": 7,
     "ties": 0,
-    "points_for": 1660.4,
-    "points_against": 1634.1
+    "points_for": 1777.0,
+    "points_against": 1760.95
+  },
+  {
+    "team_id": 12,
+    "team_name": "Certfied Mid",
+    "final_standing": 0,
+    "wins": 6,
+    "losses": 7,
+    "ties": 0,
+    "points_for": 1741.1999999999996,
+    "points_against": 1869.3
   },
   {
     "team_id": 6,
     "team_name": "Go Get Some Wins Bro",
     "final_standing": 0,
     "wins": 5,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1808.8500000000001,
-    "points_against": 1772.5
+    "points_for": 1914.2500000000002,
+    "points_against": 1901.75
   },
   {
     "team_id": 5,
     "team_name": "Cancun in 6",
     "final_standing": 0,
     "wins": 5,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1715.7999999999997,
-    "points_against": 1751.7
+    "points_for": 1858.0499999999997,
+    "points_against": 1910.75
   },
   {
     "team_id": 8,
     "team_name": "Team Mickey Mouse",
     "final_standing": 0,
     "wins": 5,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1668.4,
-    "points_against": 1713.15
+    "points_for": 1772.5,
+    "points_against": 1866.5
   },
   {
-    "team_id": 12,
-    "team_name": "Certfied Mid",
+    "team_id": 11,
+    "team_name": "Sorry This Had 2 Happen 2 U",
     "final_standing": 0,
     "wins": 5,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1582.1499999999996,
-    "points_against": 1727.05
+    "points_for": 1635.45,
+    "points_against": 1825.4
   },
   {
     "team_id": 10,
     "team_name": "Scam Little",
     "final_standing": 0,
     "wins": 5,
-    "losses": 7,
-    "ties": 0,
-    "points_for": 1551.7500000000002,
-    "points_against": 1784.6
-  },
-  {
-    "team_id": 11,
-    "team_name": "Sorry This Had 2 Happen 2 U",
-    "final_standing": 0,
-    "wins": 4,
     "losses": 8,
     "ties": 0,
-    "points_for": 1508.6000000000001,
-    "points_against": 1708.8
+    "points_for": 1619.9500000000003,
+    "points_against": 1951.2
   },
   {
     "team_id": 9,
     "team_name": "RB Stash",
     "final_standing": 0,
-    "wins": 1,
+    "wins": 2,
     "losses": 11,
     "ties": 0,
-    "points_for": 1457.2,
-    "points_against": 1787.05
+    "points_for": 1623.8,
+    "points_against": 1855.25
   }
 ]

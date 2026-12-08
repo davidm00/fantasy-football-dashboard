@@ -21265,10 +21265,10 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 4,
-    "home_score": 116.3,
+    "home_score": 129.25,
     "home_lineup": [
       {
         "player_id": 4242335,
@@ -21300,7 +21300,7 @@
         "position": "WR",
         "pro_team": "SEA",
         "slot_position": "WR",
-        "points": 0
+        "points": 5.2
       },
       {
         "player_id": 4569173,
@@ -21332,7 +21332,7 @@
         "position": "QB",
         "pro_team": "DAL",
         "slot_position": "QB",
-        "points": 0
+        "points": 7.75
       },
       {
         "player_id": 4429096,
@@ -21558,10 +21558,10 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 5,
-    "home_score": 116.35,
+    "home_score": 142.25,
     "home_lineup": [
       {
         "player_id": 4241389,
@@ -21569,7 +21569,7 @@
         "position": "WR",
         "pro_team": "DAL",
         "slot_position": "WR",
-        "points": 0
+        "points": 20.9
       },
       {
         "player_id": 4890973,
@@ -21617,7 +21617,7 @@
         "position": "K",
         "pro_team": "DAL",
         "slot_position": "K",
-        "points": 0
+        "points": 4.0
       },
       {
         "player_id": 4695883,
@@ -21705,7 +21705,7 @@
         "position": "D/ST",
         "pro_team": "BUF",
         "slot_position": "D/ST",
-        "points": 4.0
+        "points": 5.0
       }
     ],
     "away_team_id": 12,
@@ -21843,10 +21843,10 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 7,
-    "home_score": 120.35,
+    "home_score": 127.95,
     "home_lineup": [
       {
         "player_id": 4362628,
@@ -21894,7 +21894,7 @@
         "position": "RB",
         "pro_team": "DAL",
         "slot_position": "RB",
-        "points": 0
+        "points": 7.6
       },
       {
         "player_id": 15847,
@@ -22136,7 +22136,7 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 11,
     "home_score": 126.85,
@@ -22235,7 +22235,7 @@
         "position": "WR",
         "pro_team": "DAL",
         "slot_position": "BE",
-        "points": 0
+        "points": 7.3
       },
       {
         "player_id": 5081432,
@@ -22279,7 +22279,7 @@
       }
     ],
     "away_team_id": 3,
-    "away_score": 108.95,
+    "away_score": 116.6,
     "away_lineup": [
       {
         "player_id": 4374302,
@@ -22383,7 +22383,7 @@
         "position": "QB",
         "pro_team": "SEA",
         "slot_position": "QB",
-        "points": 0
+        "points": 7.65
       },
       {
         "player_id": 4360516,
@@ -22423,16 +22423,16 @@
         "position": "RB",
         "pro_team": "SEA",
         "slot_position": "BE",
-        "points": 0
+        "points": 11.2
       }
     ]
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 8,
-    "home_score": 97.35,
+    "home_score": 104.1,
     "home_lineup": [
       {
         "player_id": 4362238,
@@ -22512,7 +22512,7 @@
         "position": "D/ST",
         "pro_team": "SEA",
         "slot_position": "BE",
-        "points": 0
+        "points": 13.0
       },
       {
         "player_id": 4685720,
@@ -22560,7 +22560,7 @@
         "position": "LB",
         "pro_team": "SEA",
         "slot_position": "DP",
-        "points": 0
+        "points": 6.75
       },
       {
         "player_id": -16034,
@@ -22580,7 +22580,7 @@
       }
     ],
     "away_team_id": 2,
-    "away_score": 148.05,
+    "away_score": 153.35,
     "away_lineup": [
       {
         "player_id": 4430807,
@@ -22620,7 +22620,7 @@
         "position": "WR",
         "pro_team": "DAL",
         "slot_position": "WR",
-        "points": 0
+        "points": 5.3
       },
       {
         "player_id": 3916148,
@@ -22730,10 +22730,10 @@
   },
   {
     "week": 13,
-    "status": "in_progress",
+    "status": "final",
     "is_playoff": false,
     "home_team_id": 9,
-    "home_score": 123.5,
+    "home_score": 166.6,
     "home_lineup": [
       {
         "player_id": 4262921,
@@ -22813,7 +22813,7 @@
         "position": "RB",
         "pro_team": "SEA",
         "slot_position": "RB",
-        "points": 0
+        "points": 26.5
       },
       {
         "player_id": 4575517,
@@ -22853,7 +22853,7 @@
         "position": "TE",
         "pro_team": "SEA",
         "slot_position": "TE",
-        "points": 0
+        "points": 16.6
       },
       {
         "player_id": -16028,
