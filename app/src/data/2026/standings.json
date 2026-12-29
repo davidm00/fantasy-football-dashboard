@@ -3,120 +3,120 @@
     "team_id": 4,
     "team_name": "2nd Round Exit",
     "final_standing": 0,
-    "wins": 12,
+    "wins": 13,
     "losses": 1,
     "ties": 0,
-    "points_for": 2033.8500000000001,
-    "points_against": 1755.55
+    "points_for": 2206.05,
+    "points_against": 1907.1
   },
   {
     "team_id": 2,
     "team_name": "Smack That Ahh",
     "final_standing": 0,
-    "wins": 11,
+    "wins": 12,
     "losses": 2,
     "ties": 0,
-    "points_for": 2031.6999999999998,
-    "points_against": 1781.85
+    "points_for": 2246.25,
+    "points_against": 1932.5
   },
   {
     "team_id": 7,
-    "team_name": "Jhajuan Fan Club President",
+    "team_name": "Chase ma Ballz",
     "final_standing": 0,
-    "wins": 10,
+    "wins": 11,
     "losses": 3,
     "ties": 0,
-    "points_for": 2074.5,
-    "points_against": 1704.6
+    "points_for": 2227.25,
+    "points_against": 1845.35
+  },
+  {
+    "team_id": 12,
+    "team_name": "Lisan Al Gaib",
+    "final_standing": 0,
+    "wins": 7,
+    "losses": 7,
+    "ties": 0,
+    "points_for": 1893.7499999999995,
+    "points_against": 2003.25
   },
   {
     "team_id": 1,
-    "team_name": "Kill Me Before",
+    "team_name": "Vic Fan Club President",
     "final_standing": 0,
     "wins": 6,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1911.8,
-    "points_against": 1810.95
+    "points_for": 2063.35,
+    "points_against": 1983.15
+  },
+  {
+    "team_id": 5,
+    "team_name": "HAHA GEORGE #L.A.N.K",
+    "final_standing": 0,
+    "wins": 6,
+    "losses": 8,
+    "ties": 0,
+    "points_for": 1983.8499999999997,
+    "points_against": 2030.1
+  },
+  {
+    "team_id": 8,
+    "team_name": "Team Mickey Mouse",
+    "final_standing": 0,
+    "wins": 6,
+    "losses": 8,
+    "ties": 0,
+    "points_for": 1946.3,
+    "points_against": 1965.95
   },
   {
     "team_id": 3,
     "team_name": "Weeenie Monarch",
     "final_standing": 0,
     "wins": 6,
-    "losses": 7,
+    "losses": 8,
     "ties": 0,
-    "points_for": 1777.0,
-    "points_against": 1760.95
-  },
-  {
-    "team_id": 12,
-    "team_name": "Certfied Mid",
-    "final_standing": 0,
-    "wins": 6,
-    "losses": 7,
-    "ties": 0,
-    "points_for": 1741.1999999999996,
-    "points_against": 1869.3
+    "points_for": 1896.35,
+    "points_against": 1886.75
   },
   {
     "team_id": 6,
-    "team_name": "Realistic Path To 0-6",
+    "team_name": "Josh Williams SZN",
     "final_standing": 0,
     "wins": 5,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 1914.2500000000002,
-    "points_against": 1901.75
-  },
-  {
-    "team_id": 5,
-    "team_name": "HAHA GEORGE #L.A.N.K",
-    "final_standing": 0,
-    "wins": 5,
-    "losses": 8,
-    "ties": 0,
-    "points_for": 1858.0499999999997,
-    "points_against": 1910.75
-  },
-  {
-    "team_id": 8,
-    "team_name": "Team Mickey Mouse",
-    "final_standing": 0,
-    "wins": 5,
-    "losses": 8,
-    "ties": 0,
-    "points_for": 1772.5,
-    "points_against": 1866.5
+    "points_for": 2048.2000000000003,
+    "points_against": 2054.3
   },
   {
     "team_id": 11,
     "team_name": "Sorry This Had 2 Happen 2 U",
     "final_standing": 0,
     "wins": 5,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 1635.45,
-    "points_against": 1825.4
+    "points_for": 1786.1000000000001,
+    "points_against": 2039.95
   },
   {
     "team_id": 10,
     "team_name": "Scam Little",
     "final_standing": 0,
     "wins": 5,
-    "losses": 8,
+    "losses": 9,
     "ties": 0,
-    "points_for": 1619.9500000000003,
-    "points_against": 1951.2
+    "points_for": 1760.7000000000003,
+    "points_against": 2103.95
   },
   {
     "team_id": 9,
     "team_name": "RB Stash",
     "final_standing": 0,
     "wins": 2,
-    "losses": 11,
+    "losses": 12,
     "ties": 0,
-    "points_for": 1623.8,
-    "points_against": 1855.25
+    "points_for": 1723.25,
+    "points_against": 2029.05
   }
 ]

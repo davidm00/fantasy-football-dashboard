@@ -59,7 +59,7 @@
       17
     ]
   },
-  "current_week": 14,
+  "current_week": 17,
   "roster_slots": {
     "QB": 1,
     "TQB": 0,
@@ -101,9 +101,9 @@
     "11": "final",
     "12": "final",
     "13": "final",
-    "14": "in_progress",
-    "15": "not_started",
-    "16": "not_started",
+    "14": "final",
+    "15": "final",
+    "16": "final",
     "17": "not_started"
   },
   "waiver_type": "faab",
